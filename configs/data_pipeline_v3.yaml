@@ -1,0 +1,19 @@
+root: "."
+raw_data: "raw_data"
+audit_output: "processed/audited_data_v3"
+safe_output: "processed/safe_data_v3"
+baseline_output: "processed/model_features/baseline_v3"
+geo_align_output: "processed/model_features/geo_align_v3"
+run_output: "runs/data_pipeline_v3"
+mode: "strict"
+forbidden_model_input_columns:
+  - TVT
+  - target_tvt
+  - target_residual
+  - Geology
+  - ANCC
+  - ASTNL
+  - ASTNU
+  - BUDA
+  - EGFDL
+  - EGFDU

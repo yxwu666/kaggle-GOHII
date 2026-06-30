@@ -1,0 +1,8 @@
+name: "cv_strict_unseen_well_v3"
+folds: 5
+group_column: "well_name"
+primary_metric: "rmse"
+leakage_policy:
+  no_well_overlap_between_train_and_validation: true
+  no_hidden_target_tvt_in_features: true
+  no_test_target_overlap_usage: true

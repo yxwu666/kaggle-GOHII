@@ -1,0 +1,36 @@
+# Raw competition data and local/generated artifacts
+raw_data/
+processed/
+processed_data/
+runs/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments and local environment files
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Notebooks and checkpoints
+.ipynb_checkpoints/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Model and temporary outputs
+*.pkl
+*.pickle
+*.parquet
+*.joblib
+*.model
+*.bin
+*.tmp
+*.log
