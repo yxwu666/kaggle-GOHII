@@ -1,0 +1,9 @@
+model_name: "DWT-based 9.251"
+model_slug: dwt_based_9251
+source_name: "nihilisticneuralnet__9-251-rogii-wellbore-geology-prediction-dwt-based.py"
+source_path: "D:\kaggle\kaggle-GOHII\runs\public_7x_replication_triage_v1\20260706T090827_public_7x_replication_triage_v1\sources\nihilisticneuralnet__9-251-rogii-wellbore-geology-prediction-dwt-based.py"
+public_lb_if_known: "9.251"
+reproduction_tier: blocked_missing_artifacts
+missing_dependencies: "numba"
+missing_artifacts: ".pkl; /kaggle/input; catboost; joblib; lgb; submission.csv"
+prediction_contract: configs/public_model_prediction_contract_v1.yaml

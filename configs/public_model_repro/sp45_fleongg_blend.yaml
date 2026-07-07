@@ -1,0 +1,9 @@
+model_name: "sp45-fleongg blend"
+model_slug: sp45_fleongg_blend
+source_name: "pixiux__rogii-dual-pipeline-blend.py"
+source_path: "D:\kaggle\kaggle-GOHII\public_sources\pixiux__rogii-dual-pipeline-blend.py"
+public_lb_if_known: ""
+reproduction_tier: blocked_missing_artifacts
+missing_dependencies: "koolbox; numba"
+missing_artifacts: "*.pkl; /kaggle/input/**/koolbox*; /kaggle/input/datasets/ravaghi/wellbore-geology-prediction-artifacts; /kaggle/input/koolbox-offline; CFG.artifacts_path; lgb*.pkl; models/catboost-{i+1}; models/lightgbm-{i+1}"
+prediction_contract: configs/public_model_prediction_contract_v1.yaml

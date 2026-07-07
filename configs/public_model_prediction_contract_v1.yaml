@@ -1,0 +1,24 @@
+version: public_model_prediction_contract_v1
+required_fields:
+  - row_id
+  - well_id
+  - fold
+  - target_tvt
+  - prediction
+  - model_name
+  - source_name
+  - prediction_type
+  - cv_name
+  - run_id
+field_aliases:
+  row_id: [id, row_id]
+  well_id: [well_name, well_id]
+  prediction_type_values: [oof, test]
+storage:
+  oof_predictions: runs/public_model_repro/<model_slug>/<model_slug>_oof_predictions.parquet
+  test_predictions: runs/public_model_repro/<model_slug>/<model_slug>_test_predictions.parquet
+rules:
+  - row_id must align exactly before ensembling
+  - oof and test predictions are saved separately
+  - test_only models are not eligible for CV weight learning
+  - raw data, model bundles, and generated large predictions remain gitignored

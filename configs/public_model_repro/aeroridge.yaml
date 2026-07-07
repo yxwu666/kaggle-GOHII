@@ -1,0 +1,9 @@
+model_name: "AeroRidge"
+model_slug: aeroridge
+source_name: "svanikkolli__aeroridge-engine-v3.py"
+source_path: "D:\kaggle\kaggle-GOHII\runs\public_7x_replication_triage_v1\20260706T090827_public_7x_replication_triage_v1\sources\svanikkolli__aeroridge-engine-v3.py"
+public_lb_if_known: ""
+reproduction_tier: blocked_missing_artifacts
+missing_dependencies: "numba"
+missing_artifacts: ".pkl; /kaggle/input; catboost; joblib; lgb; submission.csv"
+prediction_contract: configs/public_model_prediction_contract_v1.yaml
