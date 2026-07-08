@@ -1,5 +1,7 @@
 # Raw competition data and local/generated artifacts
 raw_data/
+raw data/
+rogii-wellbore-raw-data.zip
 processed/
 processed_data/
 runs/
@@ -15,6 +17,13 @@ venv/
 env/
 .env
 .env.*
+kaggle.json
+**/kaggle.json
+.kaggle/
+KAGGLE_CONFIG_DIR/
+secrets/
+*.secret
+*.token
 
 # Notebooks and checkpoints
 .ipynb_checkpoints/

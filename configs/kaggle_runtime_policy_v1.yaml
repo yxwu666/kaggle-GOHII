@@ -1,0 +1,16 @@
+preferred_public_repro_mode: kaggle_run
+fallback_public_repro_mode: local_audit_only
+continue_kaggle_runs_if_successful: true
+first_run_target: aevion_lb_7159
+confirmed_accelerator: GPU/T4
+confirmed_internet: ON
+never_fake_missing_artifacts: true
+never_commit_secrets: true
+require_user_confirmation_for:
+  - missing_kaggle_api_key
+  - competition_rule_acceptance
+  - private_or_missing_dataset_access
+  - uploading_local_data_to_kaggle
+  - enabling_gpu_or_internet
+  - downloading_large_model_bundles
+  - long_runtime_notebook_run

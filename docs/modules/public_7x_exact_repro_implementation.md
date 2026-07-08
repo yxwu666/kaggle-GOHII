@@ -2,6 +2,78 @@
 
 This module contains the local runners that inspect public 7.x notebook sources and convert them into fixed-CV diagnostics without generating submissions, zips, raw data exports, or model bundles.
 
+## Kaggle Environment Bootstrap V1
+
+- `scripts/public_7x_exact_repro/bootstrap_kaggle_environment_v1.py:15`: `PROJECT_ROOT`, `DEFAULT_OUTPUT_DIR`, `POLICY_PATH`, `COMPETITION_SLUG`, and `MIRROR_DIR` define the local bootstrap scope and artifact mirror location.
+- `scripts/public_7x_exact_repro/bootstrap_kaggle_environment_v1.py:21`: `TARGET_NOTEBOOKS` lists the public high-score notebooks whose metadata/access must be checked before Kaggle runs are queued.
+- `scripts/public_7x_exact_repro/bootstrap_kaggle_environment_v1.py:46`: `parse_args` wires the output directory, mirror directory, competition slug, accelerator, and internet policy.
+- `scripts/public_7x_exact_repro/bootstrap_kaggle_environment_v1.py:60`: `run_cmd` executes bounded Kaggle/git checks without model execution.
+- `scripts/public_7x_exact_repro/bootstrap_kaggle_environment_v1.py:71`: `kaggle_cmd` accepts either a PATH `kaggle` executable or the active venv's `python -m kaggle`.
+- `scripts/public_7x_exact_repro/bootstrap_kaggle_environment_v1.py:87`: `redact` suppresses sensitive-looking command output before reports are written.
+- `scripts/public_7x_exact_repro/bootstrap_kaggle_environment_v1.py:101`: `candidate_kaggle_json_paths` checks local credential locations without reading or logging secret contents.
+- `scripts/public_7x_exact_repro/bootstrap_kaggle_environment_v1.py:123`: `write_policy` writes `configs/kaggle_runtime_policy_v1.yaml`.
+- `scripts/public_7x_exact_repro/bootstrap_kaggle_environment_v1.py:151`: `check_kaggle_json` verifies that a local credential file exists or records the exact missing-material action.
+- `scripts/public_7x_exact_repro/bootstrap_kaggle_environment_v1.py:176`: `check_secret_tracking` verifies that `kaggle.json` is not git-tracked and that repo-local secret paths are ignored.
+- `scripts/public_7x_exact_repro/bootstrap_kaggle_environment_v1.py:196`: `check_cli` verifies that Kaggle CLI access is available.
+- `scripts/public_7x_exact_repro/bootstrap_kaggle_environment_v1.py:215`: `check_api_auth` verifies Kaggle API authentication only after CLI and credential checks pass.
+- `scripts/public_7x_exact_repro/bootstrap_kaggle_environment_v1.py:246`: `check_competitions_list` verifies account-level competition listing.
+- `scripts/public_7x_exact_repro/bootstrap_kaggle_environment_v1.py:255`: `check_competition_data` checks access to the ROGII competition files/rules-gated data.
+- `scripts/public_7x_exact_repro/bootstrap_kaggle_environment_v1.py:275`: `check_notebook_access` checks public notebook metadata access without forking or running notebooks.
+- `scripts/public_7x_exact_repro/bootstrap_kaggle_environment_v1.py:295`: `check_dataset_ops` checks dataset listing and records that dataset creation/management requires explicit user confirmation.
+- `scripts/public_7x_exact_repro/bootstrap_kaggle_environment_v1.py:319`: `static_policy_checks` records accelerator, internet, upload, download, and mirror-directory readiness gates.
+- `scripts/public_7x_exact_repro/bootstrap_kaggle_environment_v1.py:362`: `write_missing` writes `kaggle_setup_missing_requirements_v1.md` and stops the workflow when required materials are missing.
+- `scripts/public_7x_exact_repro/bootstrap_kaggle_environment_v1.py:392`: `main` runs the bootstrap sequence, writes CSV/Markdown reports, removes stale missing-requirements checklists after success, and returns nonzero when required checks fail.
+
+## Kaggle Bootstrap V1 Outputs
+
+- `configs/kaggle_runtime_policy_v1.yaml`
+- `runs/public_7x_nextstep/kaggle_environment_bootstrap_v1.csv`
+- `runs/public_7x_nextstep/kaggle_environment_bootstrap_v1.md`
+- `runs/public_7x_nextstep/kaggle_setup_missing_requirements_v1.md` when required checks fail
+
+## Kaggle Public Output Verification V1
+
+- `scripts/public_7x_exact_repro/verify_kaggle_public_outputs_v1.py:9`: `PROJECT_ROOT` and `DEFAULT_OUTPUT_DIR` anchor verification outputs under `runs/public_7x_nextstep`.
+- `scripts/public_7x_exact_repro/verify_kaggle_public_outputs_v1.py:13`: `parse_args` wires a Kaggle submission, local sample submission, model/source names, and output prefix.
+- `scripts/public_7x_exact_repro/verify_kaggle_public_outputs_v1.py:23`: `md_table` renders Markdown reports without optional dependencies.
+- `scripts/public_7x_exact_repro/verify_kaggle_public_outputs_v1.py:33`: `main` verifies row count, unique ids, missing predictions, duplicate ids, dtype, summary stats, sample-shape alignment, registry eligibility, and final-blend eligibility.
+
+## Kaggle Reproduction / Aevion V1 Outputs
+
+- `runs/public_7x_nextstep/kaggle_environment_final_verification_v1.csv`
+- `runs/public_7x_nextstep/kaggle_environment_final_verification_v1.md`
+- `runs/public_7x_nextstep/kaggle_reproduction_queue_v1.csv`
+- `runs/public_7x_nextstep/kaggle_active_run_queue_v1.csv`
+- `docs/public_7x/aevion_kaggle_runbook_v1.md`
+- `configs/aevion_kaggle_run_config_v1.yaml`
+- `runs/public_7x_nextstep/aevion_kaggle_expected_outputs_v1.csv`
+- `runs/public_7x_nextstep/aevion_kaggle_run_v1_status.csv`
+- `runs/public_7x_nextstep/aevion_kaggle_run_v1_log.md`
+- `runs/public_7x_nextstep/aevion_kaggle_run_v1_artifact_manifest.csv`
+- `runs/public_7x_nextstep/aevion_artifact_mirroring_v1.csv`
+- `runs/public_7x_nextstep/aevion_kaggle_output_verification_v1.csv`
+- `runs/public_7x_nextstep/aevion_kaggle_output_verification_v1.md`
+- `runs/public_7x_nextstep/public_prediction_registry_v9.csv`
+- `runs/public_7x_nextstep/aevion_kaggle_run_v1_decision.csv`
+- `runs/public_7x_nextstep/aevion_kaggle_run_v1_decision.md`
+- `runs/public_7x_nextstep/rogii_kaggle_run_next_prompt.md`
+- `runs/public_7x_nextstep/kaggle_environment_reproduction_v1_report.md`
+
+## rogii Kaggle Existing Public Output V1 Outputs
+
+- `configs/rogii_kaggle_run_config_v1.yaml`
+- `docs/public_7x/rogii_kaggle_runbook_v1.md`
+- `runs/public_7x_nextstep/rogii_kaggle_output_verification_v1.csv`
+- `runs/public_7x_nextstep/rogii_kaggle_output_verification_v1.md`
+- `runs/public_7x_nextstep/rogii_kaggle_run_v1_status.csv`
+- `runs/public_7x_nextstep/rogii_kaggle_run_v1_log.md`
+- `runs/public_7x_nextstep/rogii_kaggle_run_v1_artifact_manifest.csv`
+- `runs/public_7x_nextstep/rogii_artifact_mirroring_v1.csv`
+- `runs/public_7x_nextstep/public_prediction_registry_v10.csv`
+- `runs/public_7x_nextstep/rogii_kaggle_run_v1_decision.csv`
+- `runs/public_7x_nextstep/rogii_kaggle_run_v1_decision.md`
+- `runs/public_7x_nextstep/super_solution_kaggle_run_next_prompt.md`
+
 ## Selector / Projection Recovery V1
 
 - `scripts/public_7x_exact_repro/run_public_selector_projection_recovery_v1.py:21`: `BASELINE_RMSE` pins Strong Candidate Reference V1 at `12.393716111365437`.
@@ -372,3 +444,97 @@ This module contains the local runners that inspect public 7.x notebook sources 
 - `runs/public_7x_nextstep/dwt_local_reconstruction_v1_diversity_decision.md`
 - `runs/public_7x_nextstep/public_prediction_registry_v7.csv`
 - `runs/public_7x_nextstep/dwt_based_reconstruction_v1_final_report.md`
+
+## Super Solution Projection-Overwrite Recovery V1
+
+- `scripts/public_7x_exact_repro/run_super_solution_projection_overwrite_v1.py:21`: `MODEL_NAME` pins the Super Solution TOP3 audit target.
+- `scripts/public_7x_exact_repro/run_super_solution_projection_overwrite_v1.py:29`: `KEYWORDS` defines the source-discovery terms for super/top3/projection/overwrite/final-correction signals.
+- `scripts/public_7x_exact_repro/run_super_solution_projection_overwrite_v1.py:55`: `parse_args` wires public and triage source roots, raw-path config, taxonomy/priority/artifact inputs, and registry V7.
+- `scripts/public_7x_exact_repro/run_super_solution_projection_overwrite_v1.py:80`: `sanitize_source` strips notebook magic, import-time pip install, and the misplaced future import only for static compile/dry-run checks.
+- `scripts/public_7x_exact_repro/run_super_solution_projection_overwrite_v1.py:118`: `source_discovery` writes `super_solution_source_discovery_v1.csv` and classifies projection, overwrite, submission blend, model inference, artifact reads, and hardcoded-correction signals.
+- `scripts/public_7x_exact_repro/run_super_solution_projection_overwrite_v1.py:176`: `imports_for` detects block-level dependency requirements.
+- `scripts/public_7x_exact_repro/run_super_solution_projection_overwrite_v1.py:190`: `artifacts_for` extracts Kaggle mounts, working outputs, raw well CSV references, and submission/model/cache artifacts.
+- `scripts/public_7x_exact_repro/run_super_solution_projection_overwrite_v1.py:215`: `purpose_for` labels path discovery, beam/PF/ANCC/NCC, feature build, GBDT/CatBoost/Ridge stack, postprocess, smoothing, and submission blocks.
+- `scripts/public_7x_exact_repro/run_super_solution_projection_overwrite_v1.py:240`: `local_gate` separates missing dependencies, Kaggle runtime requirements, GPU requirements, and exact path blockers.
+- `scripts/public_7x_exact_repro/run_super_solution_projection_overwrite_v1.py:262`: `block_rows` builds the static execution map from AST functions/classes plus important top-level model/postprocess/submission lines.
+- `scripts/public_7x_exact_repro/run_super_solution_projection_overwrite_v1.py:350`: `build_execution_map` writes `super_solution_execution_map_v1.csv`.
+- `scripts/public_7x_exact_repro/run_super_solution_projection_overwrite_v1.py:356`: `build_artifact_resolver` writes `super_solution_artifact_resolver_v1.csv`.
+- `scripts/public_7x_exact_repro/run_super_solution_projection_overwrite_v1.py:405`: `build_dependency_resolver` writes `super_solution_dependency_resolver_v1.csv`.
+- `scripts/public_7x_exact_repro/run_super_solution_projection_overwrite_v1.py:432`: `smoke` writes compile/import/path/artifact dry-run status and stops before model execution or submission writing.
+- `scripts/public_7x_exact_repro/run_super_solution_projection_overwrite_v1.py:496`: `projection_map` extracts final correction, PF/ANCC/NCC, ridge-plane, smoothing, and submission-write blocks into CSV and docs.
+- `scripts/public_7x_exact_repro/run_super_solution_projection_overwrite_v1.py:554`: `transplant_feasibility` records why the source-visible correction is not fixed-CV transplantable as-is.
+- `scripts/public_7x_exact_repro/run_super_solution_projection_overwrite_v1.py:621`: `decision_report` writes the final twelve-answer decision table and classification.
+- `scripts/public_7x_exact_repro/run_super_solution_projection_overwrite_v1.py:669`: `main` runs discovery, execution/artifact/dependency maps, smoke, projection map, feasibility, and final decision without generating fake predictions.
+
+## Super Solution V1 Outputs
+
+- `runs/public_7x_nextstep/super_solution_source_discovery_v1.csv`
+- `runs/public_7x_nextstep/super_solution_execution_map_v1.csv`
+- `runs/public_7x_nextstep/super_solution_artifact_resolver_v1.csv`
+- `runs/public_7x_nextstep/super_solution_dependency_resolver_v1.csv`
+- `runs/public_7x_nextstep/super_solution_import_smoke_v1_status.csv`
+- `runs/public_7x_nextstep/super_solution_import_smoke_v1_report.md`
+- `runs/public_7x_nextstep/super_solution_projection_overwrite_map_v1.csv`
+- `docs/public_7x/super_solution_projection_overwrite_map_v1.md`
+- `runs/public_7x_nextstep/super_solution_transplant_feasibility_v1.csv`
+- `runs/public_7x_nextstep/super_solution_transplant_feasibility_v1_report.md`
+- `runs/public_7x_nextstep/super_solution_projection_overwrite_v1_decision.csv`
+- `runs/public_7x_nextstep/super_solution_projection_overwrite_v1_final_report.md`
+
+## rogii LB 7.201 Exact Audit V1
+
+- `scripts/public_7x_exact_repro/run_rogii7201_exact_audit_v1.py:22`: `MODEL_NAME` pins the rogii prediction-contract model name as `rogii_LB_7201`.
+- `scripts/public_7x_exact_repro/run_rogii7201_exact_audit_v1.py:28`: `parse_args` wires the public and triage source paths, raw-path config, registry V7, and Aevion comparison artifacts.
+- `scripts/public_7x_exact_repro/run_rogii7201_exact_audit_v1.py:55`: `select_source` resolves the public source before falling back to the triage cache.
+- `scripts/public_7x_exact_repro/run_rogii7201_exact_audit_v1.py:63`: `strip_notebook_magic` supports safe static compile without executing notebook shell/magic lines.
+- `scripts/public_7x_exact_repro/run_rogii7201_exact_audit_v1.py:78`: `import_rows` extracts import statements for dependency resolution.
+- `scripts/public_7x_exact_repro/run_rogii7201_exact_audit_v1.py:102`: `imports_for` detects block-level dependencies, including `koolbox`, LightGBM, CatBoost, numba, seaborn, and plotting imports.
+- `scripts/public_7x_exact_repro/run_rogii7201_exact_audit_v1.py:119`: `artifacts_for` extracts Kaggle mounts, koolbox folders, model/cache bundles, generated submissions, `features.json`, raw well CSVs, and gold-prefix artifacts.
+- `scripts/public_7x_exact_repro/run_rogii7201_exact_audit_v1.py:159`: `purpose_for` labels koolbox setup, path definitions, PF/beam/NCC, spatial ANCC, model/stacking, selector, postprocess, overwrite, gold calibration, and submission blocks.
+- `scripts/public_7x_exact_repro/run_rogii7201_exact_audit_v1.py:194`: `local_gate` marks missing dependencies, artifact-bound koolbox, Kaggle mounts, model/cache bundles, generated submissions, and GPU runtime requirements.
+- `scripts/public_7x_exact_repro/run_rogii7201_exact_audit_v1.py:218`: `build_execution_map` writes `rogii7201_execution_map_v1.csv` from AST functions/classes and important top-level source lines.
+- `scripts/public_7x_exact_repro/run_rogii7201_exact_audit_v1.py:337`: `artifact_type` classifies extracted references as custom package, Kaggle mount, model/cache bundle, submission/report artifact, raw competition data, cache artifact, or unknown.
+- `scripts/public_7x_exact_repro/run_rogii7201_exact_audit_v1.py:354`: `build_artifact_resolver` writes `rogii7201_artifact_resolver_v1.csv`.
+- `scripts/public_7x_exact_repro/run_rogii7201_exact_audit_v1.py:393`: `dependency_resolver` writes `rogii7201_dependency_resolver_v1.csv` and `docs/public_7x/rogii7201_dependency_resolution_v1.md`.
+- `scripts/public_7x_exact_repro/run_rogii7201_exact_audit_v1.py:448`: `smoke` writes compile/import/path/artifact dry-run status and stops before source execution.
+- `scripts/public_7x_exact_repro/run_rogii7201_exact_audit_v1.py:517`: `exact_inference_smoke` records why exact test prediction is skipped and does not write fake parquet predictions.
+- `scripts/public_7x_exact_repro/run_rogii7201_exact_audit_v1.py:548`: `oof_feasibility` writes fixed-CV/OOF feasibility and leakage-risk notes.
+- `scripts/public_7x_exact_repro/run_rogii7201_exact_audit_v1.py:568`: `projection_selector_map` writes the projection, overwrite, selector, blend, PF/ANCC/NCC, ridge, and gold-calibration map plus docs.
+- `scripts/public_7x_exact_repro/run_rogii7201_exact_audit_v1.py:628`: `compare_aevion` writes the rogii-vs-Aevion blocker comparison CSV/Markdown.
+- `scripts/public_7x_exact_repro/run_rogii7201_exact_audit_v1.py:653`: `maybe_registry` intentionally leaves `public_prediction_registry_v8.csv` unwritten when no real rogii prediction exists.
+- `scripts/public_7x_exact_repro/run_rogii7201_exact_audit_v1.py:657`: `final_report` writes the final twelve-answer decision table and final classification.
+- `scripts/public_7x_exact_repro/run_rogii7201_exact_audit_v1.py:699`: `main` runs the complete audit sequence without importing the public source or creating fake predictions.
+
+## rogii7201 V1 Outputs
+
+- `runs/public_7x_nextstep/rogii7201_execution_map_v1.csv`
+- `runs/public_7x_nextstep/rogii7201_artifact_resolver_v1.csv`
+- `runs/public_7x_nextstep/rogii7201_dependency_resolver_v1.csv`
+- `docs/public_7x/rogii7201_dependency_resolution_v1.md`
+- `runs/public_7x_nextstep/rogii7201_import_smoke_v1_status.csv`
+- `runs/public_7x_nextstep/rogii7201_import_smoke_v1_report.md`
+- `runs/public_7x_nextstep/rogii7201_exact_inference_smoke_v1_status.csv`
+- `runs/public_7x_nextstep/rogii7201_exact_inference_smoke_v1_report.md`
+- `runs/public_7x_nextstep/rogii7201_oof_feasibility_v1.csv`
+- `runs/public_7x_nextstep/rogii7201_projection_overwrite_selector_map_v1.csv`
+- `docs/public_7x/rogii7201_projection_overwrite_selector_map_v1.md`
+- `runs/public_7x_nextstep/rogii7201_vs_aevion_comparison_v1.csv`
+- `runs/public_7x_nextstep/rogii7201_vs_aevion_comparison_v1.md`
+- `runs/public_7x_nextstep/rogii7201_exact_audit_v1_decision.csv`
+- `runs/public_7x_nextstep/rogii7201_exact_audit_v1_final_report.md`
+
+## Super Solution Kaggle Output Mirror V1
+
+- `runs/public_7x_nextstep/aevion_rogii_test_prediction_comparison_v1.csv`: records the verified Aevion-vs-rogii test-output comparison before adding another public prediction.
+- `runs/public_7x_nextstep/aevion_rogii_test_prediction_comparison_v1.md`: summarizes the Aevion-vs-rogii near-duplicate decision.
+- `runs/public_7x_nextstep/super_solution_kaggle_metadata_v1.csv`: captures Kaggle metadata/access for `romantamrazov/rogii-super-solution-lb-top-3`.
+- `runs/public_7x_nextstep/super_solution_kaggle_metadata_v1.md`: documents that metadata access passed, the source is public, GPU is enabled, internet is disabled in the published kernel, and Kaggle reports kernel status `ERROR`.
+- `runs/public_7x_nextstep/super_solution_artifact_mirroring_v1.csv`: records the minimal mirror attempt and the absence of `submission.csv`.
+- `runs/public_7x_nextstep/super_solution_kaggle_output_verification_v1.csv`: records verification failure because no real Super Solution submission was available.
+- `runs/public_7x_nextstep/super_solution_kaggle_output_verification_v1.md`: human-readable verification report for the failed mirror.
+- `runs/public_7x_nextstep/super_solution_fresh_run_decision_v1.md`: records that a fresh Kaggle fork/run is required if Super Solution output is needed, and that the run must wait for explicit user confirmation.
+- `runs/public_7x_nextstep/final_submission_blend_readiness_v1.csv`: records shadow blend readiness with only Aevion and rogii as verified test-only candidates.
+- `runs/public_7x_nextstep/final_submission_blend_readiness_v1.md`: documents why formal final blending is not yet allowed.
+- `runs/public_7x_nextstep/kaggle_next_target_decision_v2.csv`: records the next target choice after Super Solution mirror failure.
+- `runs/public_7x_nextstep/kaggle_next_target_decision_v2.md`: human-readable next-target decision.
+- `runs/public_7x_nextstep/super_solution_kaggle_output_mirror_v1_report.md`: final report for the Super Solution mirror attempt.
