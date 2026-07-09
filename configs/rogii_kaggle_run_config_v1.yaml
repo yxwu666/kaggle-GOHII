@@ -1,0 +1,24 @@
+model_name: rogii_LB_7201
+public_notebook: baidalinadilzhan/rogii-lb-7-201
+public_notebook_id_no: 123244352
+run_mode: kaggle_existing_public_output_mirror
+accelerator: GPU/T4
+internet_policy_requested: ON
+public_metadata_enable_internet: false
+competition_sources:
+  - rogii-wellbore-geology-prediction
+dataset_sources:
+  - phongnguyn23021656/koolbox-offline
+  - fleongg/rogii-claude-models-pub
+  - ravaghi/wellbore-geology-prediction-artifacts
+expected_outputs:
+  - submission.csv
+  - rogii-lb-7-201.log
+  - gold_prefix_calibration_report.csv
+  - gold_prefix_cut_report.csv
+  - gold_prefix_submission_audit.json
+  - sp45_fleongg_blend_report.csv
+  - version2_submission_audit.json
+mirror_dir: runs/public_7x_nextstep/kaggle_mirror/rogii_lb7201_public_existing/
+fresh_run_requires_confirmation: true
+notes: "Option B accepted: Aevion existing public output accepted, then rogii existing completed public output mirrored and verified. Fresh rogii fork/run still requires confirmation before remote mutation."

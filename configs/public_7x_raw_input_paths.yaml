@@ -1,0 +1,4 @@
+raw_train_dir: "D:\\kaggle\\kaggle-GOHII\\raw data\\rogii-wellbore-geology-prediction\\train"
+raw_test_dir: "D:\\kaggle\\kaggle-GOHII\\raw data\\rogii-wellbore-geology-prediction\\test"
+horizontal_glob: "*__horizontal_well.csv"
+typewell_glob: "*__typewell.csv"

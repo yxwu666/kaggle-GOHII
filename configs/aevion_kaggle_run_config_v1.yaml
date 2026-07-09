@@ -1,0 +1,23 @@
+﻿model_name: Aevion_LB_7159
+public_notebook: aevionlabs/public-score-rogii-lb-7-159
+public_notebook_id_no: 124461993
+run_mode: kaggle_run
+accelerator: GPU/T4
+internet_policy_requested: ON
+public_metadata_enable_internet: false
+competition_sources:
+  - rogii-wellbore-geology-prediction
+dataset_sources:
+  - phongnguyn23021656/koolbox-offline
+  - fleongg/rogii-claude-models-pub
+  - ravaghi/wellbore-geology-prediction-artifacts
+expected_outputs:
+  - submission.csv
+  - output log
+  - file manifest
+  - dependency/version log if produced
+  - projection/overwrite table if produced
+mirror_dir: runs/public_7x_nextstep/kaggle_mirror/aevion_lb7159/
+existing_public_output_mirror_dir: runs/public_7x_nextstep/kaggle_mirror/aevion_lb7159_public_existing/
+fresh_run_requires_confirmation: true
+notes: "Public existing completed kernel output was mirrored and verified; fresh run still requires confirmation before creating/updating a Kaggle fork/kernel."

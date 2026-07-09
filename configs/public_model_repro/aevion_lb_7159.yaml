@@ -1,0 +1,9 @@
+model_name: "Aevion LB 7.159"
+model_slug: aevion_lb_7159
+source_name: "aevionlabs__public-score-rogii-lb-7-159.py"
+source_path: "D:\kaggle\kaggle-GOHII\public_sources\aevionlabs__public-score-rogii-lb-7-159.py"
+public_lb_if_known: "7.159"
+reproduction_tier: blocked_missing_artifacts
+missing_dependencies: "koolbox; numba"
+missing_artifacts: "*.pkl; /kaggle/input/**/koolbox*; /kaggle/input/datasets/ravaghi/wellbore-geology-prediction-artifacts; /kaggle/input/koolbox-offline; CFG.artifacts_path; lgb*.pkl; models/catboost-{i+1}; models/lightgbm-{i+1}"
+prediction_contract: configs/public_model_prediction_contract_v1.yaml

@@ -1,0 +1,9 @@
+model_name: "Super Solution TOP3"
+model_slug: super_solution_top3
+source_name: "romantamrazov__rogii-super-solution-lb-top-3.py"
+source_path: "D:\kaggle\kaggle-GOHII\runs\public_7x_replication_triage_v1\20260706T090827_public_7x_replication_triage_v1\sources\romantamrazov__rogii-super-solution-lb-top-3.py"
+public_lb_if_known: "top3"
+reproduction_tier: blocked_missing_artifacts
+missing_dependencies: "numba"
+missing_artifacts: "/kaggle/input; catboost; joblib; lgb; submission.csv"
+prediction_contract: configs/public_model_prediction_contract_v1.yaml

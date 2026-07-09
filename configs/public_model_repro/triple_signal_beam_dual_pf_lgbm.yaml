@@ -1,0 +1,9 @@
+model_name: "Triple-Signal Beam Search + Dual PF + LightGBM"
+model_slug: triple_signal_beam_dual_pf_lgbm
+source_name: "shinyanagai123__triple-signal-beam-search-dual-pf-lightgbm.py"
+source_path: "D:\kaggle\kaggle-GOHII\public_sources\shinyanagai123__triple-signal-beam-search-dual-pf-lightgbm.py"
+public_lb_if_known: ""
+reproduction_tier: tier_A_oof_and_test
+missing_dependencies: ""
+missing_artifacts: "/kaggle/input; lgb; submission.csv"
+prediction_contract: configs/public_model_prediction_contract_v1.yaml

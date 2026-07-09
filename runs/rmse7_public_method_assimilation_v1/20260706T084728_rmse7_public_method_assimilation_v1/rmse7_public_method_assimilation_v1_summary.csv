@@ -1,0 +1,4 @@
+direction,best_overall_rmse,best_blend_improvement_vs_reference_proxy,diagnostic_oracle_rmse,residual_corr_with_reference_proxy,classification
+target_free_geosteering_alignment,13.555385217482062,-0.039598105775784376,12.077392421257755,0.31983160555184476,stop
+wavelet_dtw_alignment,13.51865071876911,-0.002863607062831619,11.847939694032723,0.8508339481695171,stop
+domain_aware_geosteering_gbdt,13.507583780842197,0.008203330864080982,11.448962468454305,0.5389290976259141,medium_potential_needs_more_signal

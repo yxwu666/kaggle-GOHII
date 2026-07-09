@@ -1,0 +1,6 @@
+model,overall_rmse,well_mean_rmse,p90_well_rmse,p95_well_rmse,worst_well_rmse,top10_catastrophic_mean,reference_proxy_rmse,improvement_vs_reference_proxy,residual_corr_with_reference_proxy,reference_top10_mean,candidate_on_reference_top10_mean,reference_top10_improvement,diagnostic_oracle_rmse,improved_well_count,worsened_well_count,blend_weight
+domain_geosteering_gbdt_v1,23.76665736682023,18.779442417551373,33.94152431099954,40.45488323395341,170.0937626543603,86.57329131796004,13.515787111706278,-10.250870255113952,0.5389290976259141,44.952836472993866,47.70985274849783,-2.7570162755039647,11.448962468454305,177.0,596.0,
+domain_geosteering_gbdt_v1_blend_reference_proxy_w0.02,13.507583780842197,,,,,,13.515787111706278,0.008203330864080982,,,,,,,,0.02
+domain_geosteering_gbdt_v1_blend_reference_proxy_w0.05,13.51755259332445,,,,,,13.515787111706278,-0.0017654816181718047,,,,,,,,0.05
+domain_geosteering_gbdt_v1_blend_reference_proxy_w0.10,13.593321581920069,,,,,,13.515787111706278,-0.07753447021379145,,,,,,,,0.1
+domain_geosteering_gbdt_v1_blend_reference_proxy_w0.20,13.960874923067099,,,,,,13.515787111706278,-0.4450878113608212,,,,,,,,0.2
