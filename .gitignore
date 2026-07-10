@@ -3,6 +3,14 @@ raw_data/
 processed/
 processed_data/
 runs/
+input/
+
+# Public 7.x local inputs and generated outputs
+public_7x_replication/.venv/
+public_7x_replication/artifacts/
+public_7x_replication/generated/
+public_7x_replication/golden/
+public_7x_replication/runs/
 
 # Python caches
 __pycache__/

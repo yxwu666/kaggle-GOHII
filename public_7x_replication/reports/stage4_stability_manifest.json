@@ -1,0 +1,263 @@
+{
+  "status": "pass",
+  "elapsed_seconds": 180.07656940000015,
+  "script": {
+    "path": "D:\\kaggle\\public_7x_replication\\scripts\\run_stage4_stability_audit.py",
+    "bytes": 20578,
+    "sha256": "c7eec41fe69bce848acc983354678087a6b05021d48efe0624cc65731bcf9953"
+  },
+  "runner": {
+    "path": "D:\\kaggle\\public_7x_replication\\scripts\\run_stage4_fleongg_overlays.py",
+    "bytes": 23179,
+    "sha256": "e9c7e96bdb71b9be3e14ff8293267d3ae511e9726490af2ec49a50a253438654"
+  },
+  "runs": [
+    {
+      "run": "run_01",
+      "elapsed_seconds": 60.385427599998366,
+      "return_code": 0,
+      "manifest": {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\stability_audit\\runs\\run_01\\manifest.json",
+        "bytes": 23159,
+        "sha256": "bbf49fea0dfbb6e0196fde423736fbebe5f6d98f4442f2d732ada5da57a3630c"
+      },
+      "log": {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\stability_audit\\runs\\run_01\\process.log",
+        "bytes": 7507,
+        "sha256": "154d15ccf6fafa3eb37927793b06056db7d0f86ed3bf182f291b998ca22db029"
+      }
+    },
+    {
+      "run": "run_02",
+      "elapsed_seconds": 58.84983800000191,
+      "return_code": 0,
+      "manifest": {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\stability_audit\\runs\\run_02\\manifest.json",
+        "bytes": 23165,
+        "sha256": "f37445b5865cac65a8d3cf7b30a12a6acf68f716bec5188ca5d73b94f1cc43cf"
+      },
+      "log": {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\stability_audit\\runs\\run_02\\process.log",
+        "bytes": 7511,
+        "sha256": "82fdb840532e4e51e2fd76cf554419367dcf18c43b71f051e0abc427f3d7a100"
+      }
+    },
+    {
+      "run": "run_03",
+      "elapsed_seconds": 59.39526089999708,
+      "return_code": 0,
+      "manifest": {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\stability_audit\\runs\\run_03\\manifest.json",
+        "bytes": 23153,
+        "sha256": "586e0abfc4bbeb3433f1f32dcc3a1ad8a075683a06a2596f25bbe2695e9c145f"
+      },
+      "log": {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\stability_audit\\runs\\run_03\\process.log",
+        "bytes": 7504,
+        "sha256": "f74b229b56ed850a5ecfeb5f2208655a51de8da937cf94039ff0e64db2dc4a45"
+      }
+    }
+  ],
+  "golden_final": {
+    "path": "D:\\kaggle\\public_7x_replication\\golden\\aevion_kernel_output\\submission.csv",
+    "bytes": 334775,
+    "sha256": "2ebc68819f77feb407e5bb854906cf10b90886f7c47026e5420b02588e715fec"
+  },
+  "gates": {
+    "minimum_independent_runs": true,
+    "blend_attenuation_is_exactly_0.45": true,
+    "post_guard_pairwise_max_abs_zero": true,
+    "all_final_files_byte_equal_golden": true
+  },
+  "stage_summary": [
+    {
+      "stage": "00_sp45_projection",
+      "pairs": 3,
+      "max_pair_rmse": 0.0,
+      "mean_pair_rmse": 0.0,
+      "max_pair_mean_abs": 0.0,
+      "max_pair_p95_abs": 0.0,
+      "max_abs": 0.0,
+      "max_changed_rows": 0
+    },
+    {
+      "stage": "01_fleongg_pretrained",
+      "pairs": 3,
+      "max_pair_rmse": 0.8178668133554993,
+      "mean_pair_rmse": 0.6325304538107417,
+      "max_pair_mean_abs": 0.41463182720793795,
+      "max_pair_p95_abs": 2.169588536199626,
+      "max_abs": 3.809538422876358,
+      "max_changed_rows": 14151
+    },
+    {
+      "stage": "02_sp45_fleongg_w0.55",
+      "pairs": 3,
+      "max_pair_rmse": 0.3680400660099755,
+      "mean_pair_rmse": 0.2846387042148298,
+      "max_pair_mean_abs": 0.18658432224355528,
+      "max_pair_p95_abs": 0.9763148412894225,
+      "max_abs": 1.7142922902967257,
+      "max_changed_rows": 14151
+    },
+    {
+      "stage": "03_guarded_physical",
+      "pairs": 3,
+      "max_pair_rmse": 0.0,
+      "mean_pair_rmse": 0.0,
+      "max_pair_mean_abs": 0.0,
+      "max_pair_p95_abs": 0.0,
+      "max_abs": 0.0,
+      "max_changed_rows": 0
+    },
+    {
+      "stage": "04_gold_prefix",
+      "pairs": 3,
+      "max_pair_rmse": 0.0,
+      "mean_pair_rmse": 0.0,
+      "max_pair_mean_abs": 0.0,
+      "max_pair_p95_abs": 0.0,
+      "max_abs": 0.0,
+      "max_changed_rows": 0
+    },
+    {
+      "stage": "05_xr_recovery",
+      "pairs": 3,
+      "max_pair_rmse": 0.0,
+      "mean_pair_rmse": 0.0,
+      "max_pair_mean_abs": 0.0,
+      "max_pair_p95_abs": 0.0,
+      "max_abs": 0.0,
+      "max_changed_rows": 0
+    },
+    {
+      "stage": "06_kaggle_lf_exact",
+      "pairs": 3,
+      "max_pair_rmse": 0.0,
+      "mean_pair_rmse": 0.0,
+      "max_pair_mean_abs": 0.0,
+      "max_pair_p95_abs": 0.0,
+      "max_abs": 0.0,
+      "max_changed_rows": 0
+    }
+  ],
+  "blend_attenuation": [
+    {
+      "pair": "run_01__run_02",
+      "rmse_ratio_blend_to_fleongg": 0.45000000000002444,
+      "mean_abs_ratio_blend_to_fleongg": 0.44999999999997264,
+      "max_abs_ratio_blend_to_fleongg": 0.45000000000020773
+    },
+    {
+      "pair": "run_01__run_03",
+      "rmse_ratio_blend_to_fleongg": 0.45000000000000107,
+      "mean_abs_ratio_blend_to_fleongg": 0.4499999999999595,
+      "max_abs_ratio_blend_to_fleongg": 0.45000000000062074
+    },
+    {
+      "pair": "run_02__run_03",
+      "rmse_ratio_blend_to_fleongg": 0.4499999999999654,
+      "mean_abs_ratio_blend_to_fleongg": 0.44999999999998685,
+      "max_abs_ratio_blend_to_fleongg": 0.4499999999996767
+    }
+  ],
+  "final_hashes": [
+    {
+      "run": "run_01",
+      "raw_sha256": "0057b82992fce481dc1a67fd630ac8f8f112d78cbe55b5f82c6a9b4258d3d863",
+      "kaggle_lf_sha256": "2ebc68819f77feb407e5bb854906cf10b90886f7c47026e5420b02588e715fec",
+      "golden_sha256": "2ebc68819f77feb407e5bb854906cf10b90886f7c47026e5420b02588e715fec",
+      "byte_equal_to_golden": true,
+      "rows": 14151
+    },
+    {
+      "run": "run_02",
+      "raw_sha256": "0057b82992fce481dc1a67fd630ac8f8f112d78cbe55b5f82c6a9b4258d3d863",
+      "kaggle_lf_sha256": "2ebc68819f77feb407e5bb854906cf10b90886f7c47026e5420b02588e715fec",
+      "golden_sha256": "2ebc68819f77feb407e5bb854906cf10b90886f7c47026e5420b02588e715fec",
+      "byte_equal_to_golden": true,
+      "rows": 14151
+    },
+    {
+      "run": "run_03",
+      "raw_sha256": "0057b82992fce481dc1a67fd630ac8f8f112d78cbe55b5f82c6a9b4258d3d863",
+      "kaggle_lf_sha256": "2ebc68819f77feb407e5bb854906cf10b90886f7c47026e5420b02588e715fec",
+      "golden_sha256": "2ebc68819f77feb407e5bb854906cf10b90886f7c47026e5420b02588e715fec",
+      "byte_equal_to_golden": true,
+      "rows": 14151
+    }
+  ],
+  "upstream_existing_evidence": [
+    {
+      "stage": "aevion_ridge_pp",
+      "evidence": "one saved pair",
+      "rmse": 2.7248376147982407,
+      "mean_abs": 1.6963586848127625,
+      "p95_abs": 6.313392821331945,
+      "max_abs": 9.656081635897863,
+      "changed_rows": 14151
+    },
+    {
+      "stage": "aevion_blend_0.3_0.7",
+      "evidence": "one saved pair",
+      "rows": 14151,
+      "rmse": 0.81745128443947,
+      "mean_abs": 0.5089076054438443,
+      "p95_abs": 1.8940178463999473,
+      "max_abs": 2.8968244907682674,
+      "changed_rows": 14151
+    },
+    {
+      "stage": "aevion_sp45_projection",
+      "evidence": "one saved pair",
+      "rows": 14151,
+      "rmse": 0.7576707838342053,
+      "mean_abs": 0.5174161145895679,
+      "p95_abs": 1.6982379466080602,
+      "max_abs": 2.647896292495716,
+      "changed_rows": 14151
+    }
+  ],
+  "outputs": {
+    "pairwise": {
+      "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\stability_audit\\pairwise_stability.csv",
+      "bytes": 1681,
+      "sha256": "4c41dab5ef2cd1a722e8ccb469c856e93fe177d8ddf7b994d24209843960b154"
+    },
+    "pairwise_by_well": {
+      "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\stability_audit\\pairwise_stability_by_well.csv",
+      "bytes": 5448,
+      "sha256": "ad73a6ac516bf500313a2f0e5b1a80808d65ad297d2c996d494340ff049bf0da"
+    },
+    "stage_summary": {
+      "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\stability_audit\\stage_stability_summary.csv",
+      "bytes": 567,
+      "sha256": "d5c42a6c58693960af0cab99c4c035465dbd4e4bfce716e4f1c7cb683aba849a"
+    },
+    "blend_attenuation": {
+      "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\stability_audit\\blend_attenuation.csv",
+      "bytes": 322,
+      "sha256": "12efdca29d045a9fcf1bdcd689b6037964bcf2f6f85a4dde01e5d78f20779a41"
+    },
+    "run_vs_golden": {
+      "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\stability_audit\\run_vs_golden.csv",
+      "bytes": 4542,
+      "sha256": "2d1df3978381dece134f90aab8bf578fe2b3e81c828c58d4a41bf52d12469933"
+    },
+    "final_hashes": {
+      "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\stability_audit\\final_hashes.csv",
+      "bytes": 715,
+      "sha256": "feb619638657e12fc91f6a5a45f7e8e08110f668d2dd8d17cc2becc1c44aa3f6"
+    },
+    "end_to_end_summary": {
+      "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\stability_audit\\end_to_end_stability_summary.csv",
+      "bytes": 1019,
+      "sha256": "b3061917d25a202f97b4e3185b2f55d664c41a8d5764fab4caab102c93b2b09d"
+    },
+    "report": {
+      "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\stability_audit\\STABILITY_AUDIT.md",
+      "bytes": 1702,
+      "sha256": "567d742e899439f95bb8069517be3c8a90427d067ec98de15ffbaf1c6a7728b9"
+    }
+  }
+}

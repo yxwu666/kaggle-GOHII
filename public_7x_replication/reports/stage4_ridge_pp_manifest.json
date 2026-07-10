@@ -1,0 +1,416 @@
+{
+  "status": "pass",
+  "elapsed_seconds": 2.8211004999993747,
+  "script": {
+    "path": "D:\\kaggle\\public_7x_replication\\scripts\\run_stage4_ridge_pp.py",
+    "bytes": 15440,
+    "sha256": "b361e3542b177e59f4a9992ef84844aed78417c4890ab6cabf65f5da67623024"
+  },
+  "parameters": {
+    "alpha": 1.0,
+    "tau": 85.0,
+    "w_pf": 0.09
+  },
+  "sample_submission": {
+    "path": "D:\\kaggle\\GOH II new\\raw_data\\sample_submission.csv",
+    "bytes": 254725,
+    "sha256": "7498f19ba1be281328c31a39044d4ba5f84e71c8f4115c613b5531f42aaff85a"
+  },
+  "oof": {
+    "rows": 3783989,
+    "parts": 38,
+    "part_rows": [
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      83989
+    ],
+    "wells": 773,
+    "last_known_rmse": 15.909866076865924,
+    "ridge_raw_rmse": 10.412896849921257,
+    "pf_rmse": 14.116806846334006,
+    "ridge_pp_rmse": 10.366159977113913,
+    "pp_improvement_vs_ridge": 0.04673687280734384,
+    "pp_improvement_vs_last_known": 5.543706099752011,
+    "ridge_raw_delta_vs_stage3": -1.7763568394002505e-15
+  },
+  "worst_oof_wells": [
+    {
+      "well": "86454a6f",
+      "rows": 7964,
+      "last_known_rmse": 70.26298373606726,
+      "ridge_raw_rmse": 54.77711594581373,
+      "pf_rmse": 53.44276268545193,
+      "ridge_pp_rmse": 54.59787075845981,
+      "ridge_pp_bias": -48.25006000371355,
+      "pp_improvement_vs_ridge": 0.1792451873539207
+    },
+    {
+      "well": "389ae58f",
+      "rows": 6463,
+      "last_known_rmse": 49.76346024093865,
+      "ridge_raw_rmse": 56.579426602951514,
+      "pf_rmse": 28.755618603700817,
+      "ridge_pp_rmse": 54.05006551954333,
+      "ridge_pp_bias": -52.1741180124445,
+      "pp_improvement_vs_ridge": 2.529361083408183
+    },
+    {
+      "well": "fb03ae90",
+      "rows": 6431,
+      "last_known_rmse": 42.88774388266481,
+      "ridge_raw_rmse": 46.56396458898734,
+      "pf_rmse": 27.82400460514417,
+      "ridge_pp_rmse": 44.832771871468566,
+      "ridge_pp_bias": 42.881068891763626,
+      "pp_improvement_vs_ridge": 1.7311927175187733
+    },
+    {
+      "well": "896d15b9",
+      "rows": 4279,
+      "last_known_rmse": 29.784383804190092,
+      "ridge_raw_rmse": 43.42414407822015,
+      "pf_rmse": 24.503812234837568,
+      "ridge_pp_rmse": 41.68924733997643,
+      "ridge_pp_bias": -34.95131787763322,
+      "pp_improvement_vs_ridge": 1.7348967382437195
+    },
+    {
+      "well": "ba48188d",
+      "rows": 4166,
+      "last_known_rmse": 50.937234759331524,
+      "ridge_raw_rmse": 32.43184541450659,
+      "pf_rmse": 48.79388625033103,
+      "ridge_pp_rmse": 33.838297524130454,
+      "ridge_pp_bias": 23.234748124235086,
+      "pp_improvement_vs_ridge": -1.4064521096238636
+    },
+    {
+      "well": "91b301ce",
+      "rows": 6570,
+      "last_known_rmse": 35.315170842807696,
+      "ridge_raw_rmse": 33.07322992372988,
+      "pf_rmse": 23.39850531684003,
+      "ridge_pp_rmse": 32.087691551528685,
+      "ridge_pp_bias": 18.50507762761476,
+      "pp_improvement_vs_ridge": 0.9855383722011979
+    },
+    {
+      "well": "b0d42b0d",
+      "rows": 4971,
+      "last_known_rmse": 19.79737500048339,
+      "ridge_raw_rmse": 32.40185913216252,
+      "pf_rmse": 24.069511452063594,
+      "ridge_pp_rmse": 31.561526099146203,
+      "ridge_pp_bias": -30.56890906646079,
+      "pp_improvement_vs_ridge": 0.8403330330163179
+    },
+    {
+      "well": "2fd68f7b",
+      "rows": 4730,
+      "last_known_rmse": 60.74025382438273,
+      "ridge_raw_rmse": 31.012012785033395,
+      "pf_rmse": 37.3532214173244,
+      "ridge_pp_rmse": 31.559696440084874,
+      "ridge_pp_bias": -28.491577037980814,
+      "pp_improvement_vs_ridge": -0.547683655051479
+    },
+    {
+      "well": "1b1eba53",
+      "rows": 4655,
+      "last_known_rmse": 70.63900757329154,
+      "ridge_raw_rmse": 30.259584690364456,
+      "pf_rmse": 41.383766906028406,
+      "ridge_pp_rmse": 31.236540338315926,
+      "ridge_pp_bias": -27.5317671575298,
+      "pp_improvement_vs_ridge": -0.9769556479514705
+    },
+    {
+      "well": "5f4d2a52",
+      "rows": 5225,
+      "last_known_rmse": 56.9148558333459,
+      "ridge_raw_rmse": 28.4418254444104,
+      "pf_rmse": 43.9431928360287,
+      "ridge_pp_rmse": 29.74975300296672,
+      "ridge_pp_bias": -21.450891985611197,
+      "pp_improvement_vs_ridge": -1.3079275585563188
+    }
+  ],
+  "fallback_value": 11545.653781606963,
+  "test": {
+    "run1": {
+      "source": {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\test_predictions.parquet",
+        "bytes": 929221,
+        "sha256": "a61b3de4c5d6ae1f7e920945cc1c2c56da762924f91e665dafdf7a88d876a2c7"
+      },
+      "rows": 14151,
+      "wells": 3,
+      "unique_ids": 14151,
+      "same_id_order_as_sample": true,
+      "missing_before_fill": 0,
+      "unsmoothed_stats": {
+        "min": 11587.518644791411,
+        "max": 12238.720816962636,
+        "mean": 11904.025949030822,
+        "std": 280.5339955317699
+      },
+      "smoothed_stats": {
+        "min": 11587.605085114898,
+        "max": 12238.734991356734,
+        "mean": 11904.025934067618,
+        "std": 280.5339597692256
+      },
+      "smoothing_move": {
+        "rmse": 0.07968745936722102,
+        "mean_abs": 0.05034261253484515,
+        "p95_abs": 0.16823584825033322,
+        "max_abs": 0.8689339965221734,
+        "changed_rows": 14151
+      },
+      "outputs": {
+        "detail": {
+          "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\ridge_pp\\test_pp_run1_detail.parquet",
+          "bytes": 618497,
+          "sha256": "8b45c8420b0320337cc1c26d64ebacebe7f971e75f6324df11f2df88ecb38023"
+        },
+        "submission": {
+          "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\ridge_pp\\sub1_pp_run1.csv",
+          "bytes": 478320,
+          "sha256": "47855b814b73056df3049961f7df21d1073bbe90b04880777aa486414cae6fd8"
+        }
+      }
+    },
+    "repeat": {
+      "source": {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\test_predictions_repeat.parquet",
+        "bytes": 932407,
+        "sha256": "b61cab182bb5e45c6dbeffc8c7aad0b9d79ac6c30ca2f9df06eac36937622379"
+      },
+      "rows": 14151,
+      "wells": 3,
+      "unique_ids": 14151,
+      "same_id_order_as_sample": true,
+      "missing_before_fill": 0,
+      "unsmoothed_stats": {
+        "min": 11589.322387645574,
+        "max": 12239.287542601967,
+        "mean": 11903.758019170353,
+        "std": 278.8119460585061
+      },
+      "smoothed_stats": {
+        "min": 11589.400228640647,
+        "max": 12239.04961803895,
+        "mean": 11903.758019470442,
+        "std": 278.8119113510762
+      },
+      "smoothing_move": {
+        "rmse": 0.1226295833488817,
+        "mean_abs": 0.06671320923457731,
+        "p95_abs": 0.242127453435387,
+        "max_abs": 1.6933812753159145,
+        "changed_rows": 14151
+      },
+      "outputs": {
+        "detail": {
+          "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\ridge_pp\\test_pp_repeat_detail.parquet",
+          "bytes": 622028,
+          "sha256": "52100e5ff9b8836b97b7cef41a7d8437d1700221a25ad37fdc2b6286a4df61bb"
+        },
+        "submission": {
+          "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\ridge_pp\\sub1_pp_repeat.csv",
+          "bytes": 478319,
+          "sha256": "ef2e34218ed9195a14a2bf31e4a705051f012b511de8a9b9500336be3014c210"
+        }
+      }
+    },
+    "stability": {
+      "unsmoothed": {
+        "rmse": 2.7269299053127214,
+        "mean_abs": 1.6969466597492753,
+        "p95_abs": 6.363040369445116,
+        "max_abs": 9.78639016154193,
+        "changed_rows": 14149
+      },
+      "smoothed": {
+        "rmse": 2.7248376147982407,
+        "mean_abs": 1.6963586848127625,
+        "p95_abs": 6.313392821331945,
+        "max_abs": 9.656081635897863,
+        "changed_rows": 14151
+      }
+    },
+    "stability_by_well": {
+      "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\ridge_pp\\test_pp_stability_by_well.csv",
+      "bytes": 352,
+      "sha256": "69295263fbae5cef898ecc0cb8f8c1e032db0685ee135c4d3cb7364fbaf97a6e"
+    }
+  },
+  "golden_comparisons": {
+    "run1": {
+      "sp45_projection_submission.csv": {
+        "golden": {
+          "path": "D:\\kaggle\\public_7x_replication\\golden\\aevion_kernel_output\\sp45_projection_submission.csv",
+          "bytes": 463133,
+          "sha256": "6877da3407e5390a7cc5555417da1cea0228f61a2b75ec91999208f1ad66335c"
+        },
+        "rows": 14151,
+        "difference": {
+          "rmse": 3.5063377168700325,
+          "mean_abs": 2.5867503396346145,
+          "p95_abs": 8.26331925717659,
+          "max_abs": 11.368600709392922,
+          "changed_rows": 14151
+        }
+      },
+      "fleongg_pretrained_submission.csv": {
+        "golden": {
+          "path": "D:\\kaggle\\public_7x_replication\\golden\\aevion_kernel_output\\fleongg_pretrained_submission.csv",
+          "bytes": 463143,
+          "sha256": "dda4923a3cfaf579549a220ebe6703b119a5cccf15dfbbe5b67d596f724daceb"
+        },
+        "rows": 14151,
+        "difference": {
+          "rmse": 3.5324910141762746,
+          "mean_abs": 2.7196752109996254,
+          "p95_abs": 7.023084057972483,
+          "max_abs": 9.560314496005958,
+          "changed_rows": 14151
+        }
+      },
+      "submission_public_self_verified.csv": {
+        "golden": {
+          "path": "D:\\kaggle\\public_7x_replication\\golden\\aevion_kernel_output\\submission_public_self_verified.csv",
+          "bytes": 464612,
+          "sha256": "fdf4a8175b6ec6a70c9b78fd6916ac3c317e43f7e9c08bbca87cd02314801ca9"
+        },
+        "rows": 14151,
+        "difference": {
+          "rmse": 4.396206765283094,
+          "mean_abs": 3.143087296275244,
+          "p95_abs": 10.748948843601283,
+          "max_abs": 13.826344472292476,
+          "changed_rows": 14151
+        }
+      },
+      "submission.csv": {
+        "golden": {
+          "path": "D:\\kaggle\\public_7x_replication\\golden\\aevion_kernel_output\\submission.csv",
+          "bytes": 334775,
+          "sha256": "2ebc68819f77feb407e5bb854906cf10b90886f7c47026e5420b02588e715fec"
+        },
+        "rows": 14151,
+        "difference": {
+          "rmse": 4.395993361961844,
+          "mean_abs": 3.1431314027065858,
+          "p95_abs": 10.745400810273168,
+          "max_abs": 13.822410089438563,
+          "changed_rows": 14151
+        }
+      }
+    },
+    "repeat": {
+      "sp45_projection_submission.csv": {
+        "golden": {
+          "path": "D:\\kaggle\\public_7x_replication\\golden\\aevion_kernel_output\\sp45_projection_submission.csv",
+          "bytes": 463133,
+          "sha256": "6877da3407e5390a7cc5555417da1cea0228f61a2b75ec91999208f1ad66335c"
+        },
+        "rows": 14151,
+        "difference": {
+          "rmse": 2.357093749806651,
+          "mean_abs": 1.6141793000107163,
+          "p95_abs": 5.102377040938336,
+          "max_abs": 13.870611558049859,
+          "changed_rows": 14151
+        }
+      },
+      "fleongg_pretrained_submission.csv": {
+        "golden": {
+          "path": "D:\\kaggle\\public_7x_replication\\golden\\aevion_kernel_output\\fleongg_pretrained_submission.csv",
+          "bytes": 463143,
+          "sha256": "dda4923a3cfaf579549a220ebe6703b119a5cccf15dfbbe5b67d596f724daceb"
+        },
+        "rows": 14151,
+        "difference": {
+          "rmse": 2.575901632518346,
+          "mean_abs": 1.978873319603514,
+          "p95_abs": 5.436480494608986,
+          "max_abs": 8.706778916734038,
+          "changed_rows": 14151
+        }
+      },
+      "submission_public_self_verified.csv": {
+        "golden": {
+          "path": "D:\\kaggle\\public_7x_replication\\golden\\aevion_kernel_output\\submission_public_self_verified.csv",
+          "bytes": 464612,
+          "sha256": "fdf4a8175b6ec6a70c9b78fd6916ac3c317e43f7e9c08bbca87cd02314801ca9"
+        },
+        "rows": 14151,
+        "difference": {
+          "rmse": 2.9924340184610134,
+          "mean_abs": 2.2692052326707612,
+          "p95_abs": 6.835905239706335,
+          "max_abs": 9.423961934391627,
+          "changed_rows": 14151
+        }
+      },
+      "submission.csv": {
+        "golden": {
+          "path": "D:\\kaggle\\public_7x_replication\\golden\\aevion_kernel_output\\submission.csv",
+          "bytes": 334775,
+          "sha256": "2ebc68819f77feb407e5bb854906cf10b90886f7c47026e5420b02588e715fec"
+        },
+        "rows": 14151,
+        "difference": {
+          "rmse": 2.9921538772611957,
+          "mean_abs": 2.268986146098896,
+          "p95_abs": 6.8319708568496935,
+          "max_abs": 9.420027551535895,
+          "changed_rows": 14151
+        }
+      }
+    }
+  },
+  "outputs": {
+    "oof_metrics_by_well": {
+      "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\ridge_pp\\oof_pp_metrics_by_well.csv",
+      "bytes": 98380,
+      "sha256": "ee60f176fc4afd07b6fc1a16058cd156721f0b9197a53b778a4249cdd092623e"
+    }
+  }
+}

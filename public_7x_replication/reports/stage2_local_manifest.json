@@ -1,0 +1,4164 @@
+{
+  "status": "fail",
+  "mode": "full",
+  "created_utc": "2026-07-10T05:42:32.514317+00:00",
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:09:58) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "dataset_path": "D:\\kaggle\\GOH II new\\raw_data",
+  "artifact_path": "D:\\kaggle\\input\\datasets\\ravaghi\\wellbore-geology-prediction-artifacts",
+  "runtime": {
+    "notebook_path": "D:\\kaggle\\public_7x_replication\\sources\\aevionlabs_public-score-rogii-lb-7-159.json",
+    "notebook_sha256": "b87db31d97db284d0926f049808856ea308d612c179d680c54b9220a5a09b719",
+    "cells": [
+      {
+        "index": 2,
+        "id": "d6d5342e",
+        "execution_count": 3,
+        "lines": 23,
+        "sha256": "6861386c8b970b5b0fc99094999e65ee30178a762a385676fe8762e012a6fe0e"
+      },
+      {
+        "index": 3,
+        "id": "55e2e4e7",
+        "execution_count": 4,
+        "lines": 9,
+        "sha256": "6e753f3b16520c541e4fa63e007d2ca1b76dd258df0e94bd2bfb4fcd4a14e94b"
+      },
+      {
+        "index": 5,
+        "id": "fb34f7c1",
+        "execution_count": 6,
+        "lines": 572,
+        "sha256": "56f8570ef85ee77008fa5d8fc81307fb23d01856b4328701da8aec7e0e521e6a"
+      }
+    ],
+    "generated_module_path": "D:\\kaggle\\public_7x_replication\\generated\\aevion_preprocessing_runtime.py",
+    "generated_module_sha256": "b120a7f7f93850f3f5b2f669f0ca65f2d497d08619c72a6a50c36bef9f9beabb",
+    "module_import_seconds": 9.42532250000022,
+    "public_ncpu": 4
+  },
+  "contract": {
+    "reference_model": "D:\\kaggle\\input\\datasets\\ravaghi\\wellbore-geology-prediction-artifacts\\models\\lightgbm-1\\lgbmregressor_trainer_20260526182612.pkl",
+    "reference_model_sha256": "5b8c34db51508138826c682d9dc0787557f6bccdb9fbb858d3fad27dc0a84a39",
+    "feature_names": [
+      "last_known_tvt",
+      "pf_ancc",
+      "pf_ancc_std",
+      "pf_ancc_delta",
+      "pf_z",
+      "pf_z_delta",
+      "pf_vs_z",
+      "beam_cons_d",
+      "beam_loose_d",
+      "beam_vcons_d",
+      "beam_sm5_d",
+      "beam_vloose_d",
+      "beam_mid_d",
+      "beam_stiff_d",
+      "beam_mean_d",
+      "beam_std_d",
+      "beam_med_d",
+      "sc8_d",
+      "sc8_sc",
+      "sc15_d",
+      "sc15_sc",
+      "sc25_d",
+      "sc25_sc",
+      "sc_cons_d",
+      "sc_ens_d",
+      "sc_trust",
+      "hyb_d",
+      "sig_std",
+      "sig_mean_d",
+      "tvtF_ANCC",
+      "tvtFw_ANCC",
+      "tvtF50_ANCC",
+      "bw_ANCC",
+      "bww_ANCC",
+      "bw50_ANCC",
+      "bw_early_ANCC",
+      "bw_mid_ANCC",
+      "tvtF_ASTNU",
+      "tvtFw_ASTNU",
+      "tvtF50_ASTNU",
+      "bw_ASTNU",
+      "bww_ASTNU",
+      "bw50_ASTNU",
+      "bw_early_ASTNU",
+      "bw_mid_ASTNU",
+      "tvtF_ASTNL",
+      "tvtFw_ASTNL",
+      "tvtF50_ASTNL",
+      "bw_ASTNL",
+      "bww_ASTNL",
+      "bw50_ASTNL",
+      "bw_early_ASTNL",
+      "bw_mid_ASTNL",
+      "tvtF_EGFDU",
+      "tvtFw_EGFDU",
+      "tvtF50_EGFDU",
+      "bw_EGFDU",
+      "bww_EGFDU",
+      "bw50_EGFDU",
+      "bw_early_EGFDU",
+      "bw_mid_EGFDU",
+      "tvtF_EGFDL",
+      "tvtFw_EGFDL",
+      "tvtF50_EGFDL",
+      "bw_EGFDL",
+      "bww_EGFDL",
+      "bw50_EGFDL",
+      "bw_early_EGFDL",
+      "bw_mid_EGFDL",
+      "tvtF_BUDA",
+      "tvtFw_BUDA",
+      "tvtF50_BUDA",
+      "bw_BUDA",
+      "bww_BUDA",
+      "bw50_BUDA",
+      "bw_early_BUDA",
+      "bw_mid_BUDA",
+      "frm_rmse_ANCC",
+      "frm_rmse_ASTNU",
+      "frm_rmse_ASTNL",
+      "frm_rmse_EGFDU",
+      "frm_rmse_EGFDL",
+      "frm_rmse_BUDA",
+      "form_mean_d",
+      "form_std_d",
+      "form_rng_d",
+      "spatial_ancc_d",
+      "spatial_knn_dist",
+      "dense_ancc",
+      "dense_std",
+      "dense_dist",
+      "tvt_dense_d",
+      "tvt_densew_d",
+      "tvt_dense50_d",
+      "dense_rmse",
+      "dense_bias",
+      "dense_nb_std",
+      "pf_vs_spatial",
+      "pf_vs_dense",
+      "spatial_vs_dense",
+      "beam_vs_spatial",
+      "sc_vs_beam",
+      "cal_a",
+      "cal_b",
+      "pfx_rmse",
+      "known_len",
+      "eval_len",
+      "slp_all",
+      "slp_50",
+      "slp_z",
+      "slp_b_d_all",
+      "slp_b_d_50",
+      "ktvt_range",
+      "ktvt_std",
+      "md_since",
+      "frac",
+      "frac2",
+      "sqrt_frac",
+      "z",
+      "dx",
+      "dy",
+      "dz",
+      "dxy",
+      "dzdmd",
+      "dxdmd",
+      "dydmd",
+      "gr",
+      "gr_d1",
+      "gr_d2",
+      "gr_env",
+      "gr_nrg",
+      "gr_vs_tw_anc",
+      "gr_vs_slp_all",
+      "tda-80",
+      "tda-40",
+      "tda-20",
+      "tda-10",
+      "tda-5",
+      "tda0",
+      "tda5",
+      "tda10",
+      "tda20",
+      "tda40",
+      "tda80",
+      "tdbc-40",
+      "tdbc-20",
+      "tdbc-10",
+      "tdbc-5",
+      "tdbc-3",
+      "tdbc0",
+      "tdbc3",
+      "tdbc5",
+      "tdbc10",
+      "tdbc20",
+      "tdbc40",
+      "tdsc-30",
+      "tdsc-15",
+      "tdsc-8",
+      "tdsc-4",
+      "tdsc-2",
+      "tdsc0",
+      "tdsc2",
+      "tdsc4",
+      "tdsc8",
+      "tdsc15",
+      "tdsc30",
+      "tdpf-30",
+      "tdpf-15",
+      "tdpf-8",
+      "tdpf-4",
+      "tdpf-2",
+      "tdpf0",
+      "tdpf2",
+      "tdpf4",
+      "tdpf8",
+      "tdpf15",
+      "tdpf30",
+      "tw_range",
+      "tw_gr_mean",
+      "grm5",
+      "grs5",
+      "grm21",
+      "grs21",
+      "grm51",
+      "grs51",
+      "grm101",
+      "grs101",
+      "glag1",
+      "glead1",
+      "glag5",
+      "glead5",
+      "glag15",
+      "glead15",
+      "glag30",
+      "glead30"
+    ],
+    "feature_count": 195,
+    "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+    "oof_rows": 3783989
+  },
+  "errors": [
+    "Train row count 2360214 != OOF row count 3783989"
+  ],
+  "elapsed_seconds": 755.4050236000003,
+  "train": {
+    "requested_wells": 483,
+    "built_wells": 483,
+    "rows": 2360214,
+    "parts": 121,
+    "nan_count": 0,
+    "inf_count": 0,
+    "feature_count": 195,
+    "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+    "part_records": [
+      {
+        "part": 0,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0000.parquet",
+        "sha256": "4fe06c5c831deaf13b760492d649be55bdfa0928f70d8d0d907a2206df69a947",
+        "bytes": 10449458,
+        "requested_wells": [
+          "000d7d20",
+          "00bbac68",
+          "00e12e8b",
+          "015fe0d2"
+        ],
+        "build_elapsed_seconds": 5.372299999999996,
+        "total_elapsed_seconds": 5.606106100000034,
+        "reused": false,
+        "audit": {
+          "rows": 18447,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 18447,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 1,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0001.parquet",
+        "sha256": "e8061c7efed5fed0179d8f2a8712cf0ad8d1d49e6aa48714712436f51007e457",
+        "bytes": 11527494,
+        "requested_wells": [
+          "01869cd4",
+          "01982c1d",
+          "028d7b28",
+          "02e7fe5a"
+        ],
+        "build_elapsed_seconds": 5.708945500000482,
+        "total_elapsed_seconds": 5.953924299999926,
+        "reused": false,
+        "audit": {
+          "rows": 20840,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 20840,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 2,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0002.parquet",
+        "sha256": "4a0dcbd1a74deb81ef38e0e5889f1f1de44cb04fde3f1ae98441213f14f5149d",
+        "bytes": 9191310,
+        "requested_wells": [
+          "0390d174",
+          "03a935ae",
+          "044af7d1",
+          "0498acab"
+        ],
+        "build_elapsed_seconds": 4.715818200000285,
+        "total_elapsed_seconds": 4.913140399999975,
+        "reused": false,
+        "audit": {
+          "rows": 16514,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 16514,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 3,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0003.parquet",
+        "sha256": "644c763a686b2d25a4b2f6a0046e10e155fe91488ea8508ee9d3ab251872c83e",
+        "bytes": 9484427,
+        "requested_wells": [
+          "052d64df",
+          "05948241",
+          "059c8f24",
+          "05a0ee4d"
+        ],
+        "build_elapsed_seconds": 4.969373400000222,
+        "total_elapsed_seconds": 5.182664399999339,
+        "reused": false,
+        "audit": {
+          "rows": 16930,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 16930,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 4,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0004.parquet",
+        "sha256": "5e02ecbac7fa311dfec7ce67ac8e30ec9519dd10419fb13e0628d67fcacec33c",
+        "bytes": 10315529,
+        "requested_wells": [
+          "060ab2b8",
+          "06df5958",
+          "071d7b45",
+          "0849b4e2"
+        ],
+        "build_elapsed_seconds": 5.370402900000045,
+        "total_elapsed_seconds": 5.590485099999569,
+        "reused": false,
+        "audit": {
+          "rows": 18515,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 18515,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 5,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0005.parquet",
+        "sha256": "3ab3190a78761f3caed6f19408510184843aebad8132b038cddcb74490a2e7f9",
+        "bytes": 11968197,
+        "requested_wells": [
+          "084d66f9",
+          "08fecf00",
+          "09053135",
+          "09441b8d"
+        ],
+        "build_elapsed_seconds": 5.90389260000029,
+        "total_elapsed_seconds": 6.16672490000019,
+        "reused": false,
+        "audit": {
+          "rows": 20854,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 20854,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 6,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0006.parquet",
+        "sha256": "9d6c51f82f563262789bbfd28fee245c68f32710a553c2331f6cd5c2048b57f0",
+        "bytes": 11432319,
+        "requested_wells": [
+          "0955cd6c",
+          "09ec2ca9",
+          "0a57a29c",
+          "0bbf5e67"
+        ],
+        "build_elapsed_seconds": 5.940015600000152,
+        "total_elapsed_seconds": 6.18649970000024,
+        "reused": false,
+        "audit": {
+          "rows": 21199,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 21199,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 7,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0007.parquet",
+        "sha256": "f1cfa8f0f80e47ccea9b2d1fcfa8b860ac873f6f09a98869653358c4b9f67987",
+        "bytes": 11456928,
+        "requested_wells": [
+          "0be01c24",
+          "0c1b160c",
+          "0d99f8e4",
+          "0dc5e64d"
+        ],
+        "build_elapsed_seconds": 5.83026400000017,
+        "total_elapsed_seconds": 6.090808200000538,
+        "reused": false,
+        "audit": {
+          "rows": 20494,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 20494,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 8,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0008.parquet",
+        "sha256": "40013e9d4ed26da7f81d954f584f8ef127f5cbdc64f909ab27f02321e1f9be95",
+        "bytes": 10858149,
+        "requested_wells": [
+          "0dc835f3",
+          "0dd99dc5",
+          "0e5e560d",
+          "109d9d70"
+        ],
+        "build_elapsed_seconds": 5.7917859999997745,
+        "total_elapsed_seconds": 6.0134477999999945,
+        "reused": false,
+        "audit": {
+          "rows": 19238,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 19238,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 9,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0009.parquet",
+        "sha256": "f910ca621b25ebdb311cf2f8b6cbd0f1edac1aeb9b35d32e82cd8d970fbb8767",
+        "bytes": 10200261,
+        "requested_wells": [
+          "10a1281a",
+          "10b89021",
+          "10be2420",
+          "113011eb"
+        ],
+        "build_elapsed_seconds": 5.215987999999925,
+        "total_elapsed_seconds": 5.443400799999836,
+        "reused": false,
+        "audit": {
+          "rows": 17566,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 17566,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 10,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0010.parquet",
+        "sha256": "622a5328ce527399eec3e5e52e592a4d6e372220f4a496afa77c24e9f82d6288",
+        "bytes": 9455879,
+        "requested_wells": [
+          "1131525f",
+          "11d0f5ac",
+          "12203f2a",
+          "122bd617"
+        ],
+        "build_elapsed_seconds": 5.038737899999433,
+        "total_elapsed_seconds": 5.248573099999703,
+        "reused": false,
+        "audit": {
+          "rows": 16873,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 16873,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 11,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0011.parquet",
+        "sha256": "9c1dc73e87fbee767016710a230a2db1fe4b043872af0ace53459cdcb71bf0bb",
+        "bytes": 13472172,
+        "requested_wells": [
+          "125be846",
+          "1285a37b",
+          "1295a25b",
+          "12f0cd90"
+        ],
+        "build_elapsed_seconds": 6.720438899999863,
+        "total_elapsed_seconds": 7.014379400000507,
+        "reused": false,
+        "audit": {
+          "rows": 23605,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 23605,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 12,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0012.parquet",
+        "sha256": "c7f8e7a2eefdc04fd5b10085fed75d4d16e00a1e3a75bde8cb9e49797dddd048",
+        "bytes": 12179592,
+        "requested_wells": [
+          "137d1e44",
+          "13ce113d",
+          "13f598d9",
+          "14a53cb3"
+        ],
+        "build_elapsed_seconds": 6.766466000000037,
+        "total_elapsed_seconds": 7.036386300000231,
+        "reused": false,
+        "audit": {
+          "rows": 21745,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 21745,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 13,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0013.parquet",
+        "sha256": "5d54bb57b3f5a474f5df8860fe39a3b3d67c9d03ad6c741c82390c8f1ebce86f",
+        "bytes": 10747224,
+        "requested_wells": [
+          "14ab73fb",
+          "14ad5efb",
+          "14fee784",
+          "153552f5"
+        ],
+        "build_elapsed_seconds": 6.146912899999734,
+        "total_elapsed_seconds": 6.369001000000026,
+        "reused": false,
+        "audit": {
+          "rows": 19096,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 19096,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 14,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0014.parquet",
+        "sha256": "3d4d385f252cb40ffb910e307a93ea50673602551eaa3e6d39e088d25dae9847",
+        "bytes": 11472720,
+        "requested_wells": [
+          "1550491d",
+          "155887bb",
+          "1590af81",
+          "15e154a1"
+        ],
+        "build_elapsed_seconds": 5.851987499999268,
+        "total_elapsed_seconds": 6.114563099999941,
+        "reused": false,
+        "audit": {
+          "rows": 20015,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 20015,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 15,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0015.parquet",
+        "sha256": "312029b42b615b188e4de2f679068dcc5712836347aa0d0596c19d3c4d035615",
+        "bytes": 11979195,
+        "requested_wells": [
+          "1619e2ca",
+          "16e4a047",
+          "173ed841",
+          "1770d7c6"
+        ],
+        "build_elapsed_seconds": 6.155514900000526,
+        "total_elapsed_seconds": 6.414812400000301,
+        "reused": false,
+        "audit": {
+          "rows": 20697,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 20697,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 16,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0016.parquet",
+        "sha256": "48807a47f529135b8d323beed5884ec6d81695effa0746c842cd63826d2ea046",
+        "bytes": 10627160,
+        "requested_wells": [
+          "177622d7",
+          "18d24f7b",
+          "19137a89",
+          "1944513c"
+        ],
+        "build_elapsed_seconds": 5.636865999999827,
+        "total_elapsed_seconds": 5.872647000000143,
+        "reused": false,
+        "audit": {
+          "rows": 18701,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 18701,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 17,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0017.parquet",
+        "sha256": "3666a9a010429429c6ec6332d563bbe3339377f98b236f8282bb04c6deccd4d5",
+        "bytes": 13310842,
+        "requested_wells": [
+          "197f8a5a",
+          "19871e7f",
+          "198a5607",
+          "19fb4f7b"
+        ],
+        "build_elapsed_seconds": 6.788184099999853,
+        "total_elapsed_seconds": 7.098235299999942,
+        "reused": false,
+        "audit": {
+          "rows": 23474,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 23474,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 18,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0018.parquet",
+        "sha256": "0695da4752a2dad1e20da3757fbd5189d8d45addc38b596496918dc96b4ea386",
+        "bytes": 10074253,
+        "requested_wells": [
+          "1a518997",
+          "1a68190b",
+          "1a730ac2",
+          "1aaf1da0"
+        ],
+        "build_elapsed_seconds": 5.456404300000031,
+        "total_elapsed_seconds": 5.6763475999996444,
+        "reused": false,
+        "audit": {
+          "rows": 18489,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 18489,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 19,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0019.parquet",
+        "sha256": "075ad385c8397944d1a23a45d09c3b27d05f67a6d3d6a187129f8902608adb07",
+        "bytes": 11920945,
+        "requested_wells": [
+          "1b08ed48",
+          "1b1c5372",
+          "1b1eba53",
+          "1b6ba517"
+        ],
+        "build_elapsed_seconds": 5.946135899999717,
+        "total_elapsed_seconds": 6.207891199999722,
+        "reused": false,
+        "audit": {
+          "rows": 21131,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 21131,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 20,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0020.parquet",
+        "sha256": "0069ea1cd25e31057fa938ae49a7e70718cabd609dbafc97c141f94259ec6c33",
+        "bytes": 9330034,
+        "requested_wells": [
+          "1b82b665",
+          "1bcb2fcf",
+          "1beca81d",
+          "1d3fbf02"
+        ],
+        "build_elapsed_seconds": 4.828117799999745,
+        "total_elapsed_seconds": 5.050913000000037,
+        "reused": false,
+        "audit": {
+          "rows": 16060,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 16060,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 21,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0021.parquet",
+        "sha256": "2e1f9c8fd70f6155671e18086cbb605c2b72cad0f7b7152e81b58a2f49b48727",
+        "bytes": 11433133,
+        "requested_wells": [
+          "1d78281a",
+          "1e30dedf",
+          "1e5e3573",
+          "1f9afacb"
+        ],
+        "build_elapsed_seconds": 5.579526099999384,
+        "total_elapsed_seconds": 5.832901200000379,
+        "reused": false,
+        "audit": {
+          "rows": 19828,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 19828,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 22,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0022.parquet",
+        "sha256": "94b601ebad19d6565554cc568025d083907ac0e400ed5ff5b113989f63cc5d77",
+        "bytes": 10375612,
+        "requested_wells": [
+          "1fdbba44",
+          "1fee2b62",
+          "20096916",
+          "200d233d"
+        ],
+        "build_elapsed_seconds": 5.524005500000385,
+        "total_elapsed_seconds": 5.747977199999696,
+        "reused": false,
+        "audit": {
+          "rows": 18611,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 18611,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 23,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0023.parquet",
+        "sha256": "3636d83bc35847dc1a3d96e1801e67f88a7d70bb2760abb141583ecbdc064d26",
+        "bytes": 14481639,
+        "requested_wells": [
+          "201661b5",
+          "203721ab",
+          "20402d71",
+          "2043abc5"
+        ],
+        "build_elapsed_seconds": 7.055658500000391,
+        "total_elapsed_seconds": 7.360442700000021,
+        "reused": false,
+        "audit": {
+          "rows": 25015,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 25015,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 24,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0024.parquet",
+        "sha256": "885bd642ba3cd102f625316d4ed1a35ca6e6a9dbeb4b580d102edb4e60048049",
+        "bytes": 11420938,
+        "requested_wells": [
+          "204cc64b",
+          "206b6193",
+          "2075c696",
+          "22c5f93f"
+        ],
+        "build_elapsed_seconds": 6.085144300000138,
+        "total_elapsed_seconds": 6.340340300000207,
+        "reused": false,
+        "audit": {
+          "rows": 19700,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 19700,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 25,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0025.parquet",
+        "sha256": "713c786a688470cd1c001597f49ac9bd9a3acb6f976d4c139a90e29355feb8c0",
+        "bytes": 11837985,
+        "requested_wells": [
+          "230eaaa3",
+          "2364716c",
+          "23b9beb0",
+          "24d8997e"
+        ],
+        "build_elapsed_seconds": 6.095692599999893,
+        "total_elapsed_seconds": 6.343972499999836,
+        "reused": false,
+        "audit": {
+          "rows": 19788,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 19788,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 26,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0026.parquet",
+        "sha256": "f6b77189c6cf25156cffe9aab3af57d7ec71ad02e74ce40d5b2fb27ab2812c0d",
+        "bytes": 9773960,
+        "requested_wells": [
+          "25050f63",
+          "25939962",
+          "25fd32b3",
+          "261785ee"
+        ],
+        "build_elapsed_seconds": 5.112083699999857,
+        "total_elapsed_seconds": 5.331694000000425,
+        "reused": false,
+        "audit": {
+          "rows": 16974,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 16974,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 27,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0027.parquet",
+        "sha256": "61813876c50629a5027b9528af54059a58b1123f5c2fb2e08060be7c31c61d1f",
+        "bytes": 11761936,
+        "requested_wells": [
+          "264feceb",
+          "26623a50",
+          "26d3a96a",
+          "272abef3"
+        ],
+        "build_elapsed_seconds": 5.942906199999925,
+        "total_elapsed_seconds": 6.200359799999205,
+        "reused": false,
+        "audit": {
+          "rows": 20256,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 20256,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 28,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0028.parquet",
+        "sha256": "92563a99c445ab677c31cdeb9ad06d97ffdd2a00deaa1bf7b861f03e8e7ee21a",
+        "bytes": 12237659,
+        "requested_wells": [
+          "27300fd5",
+          "276b012a",
+          "27c3155b",
+          "27ebb9b9"
+        ],
+        "build_elapsed_seconds": 6.2728089000002,
+        "total_elapsed_seconds": 6.538665099999889,
+        "reused": false,
+        "audit": {
+          "rows": 21028,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 21028,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 29,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0029.parquet",
+        "sha256": "26d6c1aef45671a76ebd83c4b5f46670592e2c446cc7b0b88ee4ab3af7d619ce",
+        "bytes": 9890771,
+        "requested_wells": [
+          "283269ac",
+          "28473855",
+          "28f4eda9",
+          "29b24409"
+        ],
+        "build_elapsed_seconds": 5.50203380000039,
+        "total_elapsed_seconds": 5.71343909999996,
+        "reused": false,
+        "audit": {
+          "rows": 17769,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 17769,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 30,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0030.parquet",
+        "sha256": "016b948bbe4ceb59dd100fae7628ae2e4e03348e64ea964fc59c34eb5f8939e0",
+        "bytes": 8515286,
+        "requested_wells": [
+          "29de15c8",
+          "2ab29395",
+          "2ac7cb6b",
+          "2acc78d4"
+        ],
+        "build_elapsed_seconds": 4.660292800000207,
+        "total_elapsed_seconds": 4.85674199999994,
+        "reused": false,
+        "audit": {
+          "rows": 14539,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 14539,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 31,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0031.parquet",
+        "sha256": "97ad699a6a8dc8811c8d5dfedeb6e8ea9a7e8a1fd06b0ba57a91ff34bc33443f",
+        "bytes": 9632146,
+        "requested_wells": [
+          "2b034622",
+          "2b06ad65",
+          "2b547943",
+          "2be5c96a"
+        ],
+        "build_elapsed_seconds": 5.028890300000057,
+        "total_elapsed_seconds": 5.249130600000171,
+        "reused": false,
+        "audit": {
+          "rows": 17149,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 17149,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 32,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0032.parquet",
+        "sha256": "d4b00ef68311a1d125bfcdeea398b9c27d56f27312ca0d8211d267ea3c06fe5d",
+        "bytes": 12580813,
+        "requested_wells": [
+          "2bff06cf",
+          "2c0c4a4e",
+          "2cee0cba",
+          "2d0c268a"
+        ],
+        "build_elapsed_seconds": 6.594158599999901,
+        "total_elapsed_seconds": 6.86844629999996,
+        "reused": false,
+        "audit": {
+          "rows": 22464,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 22464,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 33,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0033.parquet",
+        "sha256": "01e935fe92bfc5db9fe69550b0f4900bca0dd355fd8807d461200ed7e5ce4546",
+        "bytes": 13478268,
+        "requested_wells": [
+          "2d179ded",
+          "2d196986",
+          "2d2d0c6b",
+          "2d35f86d"
+        ],
+        "build_elapsed_seconds": 6.674297199999273,
+        "total_elapsed_seconds": 6.972062499999993,
+        "reused": false,
+        "audit": {
+          "rows": 23423,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 23423,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 34,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0034.parquet",
+        "sha256": "965817469533edd47bbe53d68afc14e0b61e7f15f2ff2669bd18e50bd1aee4e5",
+        "bytes": 13501131,
+        "requested_wells": [
+          "2d9f6cb9",
+          "2ddad940",
+          "2e29e833",
+          "2e43c2ea"
+        ],
+        "build_elapsed_seconds": 6.662331200000153,
+        "total_elapsed_seconds": 6.976989300000241,
+        "reused": false,
+        "audit": {
+          "rows": 23795,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 23795,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 35,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0035.parquet",
+        "sha256": "81ce98dba6f57c2b5735e052056635c5f7f63923ab8239a14375634554c9ffdb",
+        "bytes": 9130639,
+        "requested_wells": [
+          "2e63d9de",
+          "2ee0235b",
+          "2f19d536",
+          "2f8e53c3"
+        ],
+        "build_elapsed_seconds": 4.9211977999993906,
+        "total_elapsed_seconds": 5.13087059999998,
+        "reused": false,
+        "audit": {
+          "rows": 15937,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 15937,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 36,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0036.parquet",
+        "sha256": "1d5b41575c180414fa73e1381d57f2ab567637598f5c000fd2cf1fe0e13eaedb",
+        "bytes": 8402339,
+        "requested_wells": [
+          "2fa01aa6",
+          "2fd68f7b",
+          "2fe023be",
+          "30d75030"
+        ],
+        "build_elapsed_seconds": 4.516213200000493,
+        "total_elapsed_seconds": 4.706215600000178,
+        "reused": false,
+        "audit": {
+          "rows": 14529,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 14529,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 37,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0037.parquet",
+        "sha256": "e74fa0cbcbbbd95eecfac26e7b8b38a736298ba41565ea121b762cb6b766e79a",
+        "bytes": 11373080,
+        "requested_wells": [
+          "310c71a5",
+          "32fe84c9",
+          "33c40295",
+          "3407f5bf"
+        ],
+        "build_elapsed_seconds": 5.867152599999827,
+        "total_elapsed_seconds": 6.118006099999548,
+        "reused": false,
+        "audit": {
+          "rows": 19460,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 19460,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 38,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0038.parquet",
+        "sha256": "15cd9a9079b6b3dcb6844c7d7cae417ac9fc122c4f2987db1f6a2371ee901179",
+        "bytes": 11303146,
+        "requested_wells": [
+          "3417285d",
+          "347242c8",
+          "353e5502",
+          "357c12f9"
+        ],
+        "build_elapsed_seconds": 6.03870089999964,
+        "total_elapsed_seconds": 6.290111199999956,
+        "reused": false,
+        "audit": {
+          "rows": 19185,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 19185,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 39,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0039.parquet",
+        "sha256": "017573bd2bf97d84f2bf91e2a020ad5bc7446c92c3a76592358f8dc2d92d4823",
+        "bytes": 13065935,
+        "requested_wells": [
+          "3584a6eb",
+          "35b30c7f",
+          "35b3ef6a",
+          "367456ce"
+        ],
+        "build_elapsed_seconds": 7.155977299999904,
+        "total_elapsed_seconds": 7.436204999999973,
+        "reused": false,
+        "audit": {
+          "rows": 23546,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 23546,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 40,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0040.parquet",
+        "sha256": "24d88e337f0797534830905c2014c312cbbde2ddefa1dac99be41040f9421032",
+        "bytes": 10926701,
+        "requested_wells": [
+          "368131f9",
+          "368fe682",
+          "3690a146",
+          "37344c2a"
+        ],
+        "build_elapsed_seconds": 5.774551200000133,
+        "total_elapsed_seconds": 6.011370500000339,
+        "reused": false,
+        "audit": {
+          "rows": 19197,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 19197,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 41,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0041.parquet",
+        "sha256": "0436eae7d6ca711e2f4c67eec50c565cbeecfab5f438cd405f83dc9327e7c9d8",
+        "bytes": 12651479,
+        "requested_wells": [
+          "373ef48b",
+          "374be387",
+          "37d36812",
+          "38991fd4"
+        ],
+        "build_elapsed_seconds": 6.966979800000445,
+        "total_elapsed_seconds": 7.249366099999861,
+        "reused": false,
+        "audit": {
+          "rows": 22639,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 22639,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 42,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0042.parquet",
+        "sha256": "370f0419ee79d91a6645886c5338c0cbef3bed9ab9a0d6f4cef68550ac76ec13",
+        "bytes": 10945907,
+        "requested_wells": [
+          "389ae58f",
+          "3932faa6",
+          "398dce4b",
+          "39b51819"
+        ],
+        "build_elapsed_seconds": 5.87560190000022,
+        "total_elapsed_seconds": 6.113025300000118,
+        "reused": false,
+        "audit": {
+          "rows": 19312,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 19312,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 43,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0043.parquet",
+        "sha256": "2d2c3ab2cf9aef619067d08771cd6298e92f4723e45d702314ce0c84291537b6",
+        "bytes": 8535440,
+        "requested_wells": [
+          "3a0af893",
+          "3a223519",
+          "3a7dd95d",
+          "3a824aa7"
+        ],
+        "build_elapsed_seconds": 4.546329100000548,
+        "total_elapsed_seconds": 4.742192000000614,
+        "reused": false,
+        "audit": {
+          "rows": 14783,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 14783,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 44,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0044.parquet",
+        "sha256": "d2ecbf7ba596ac3edc9562321c8c75aae5af129771c397a86b74d52514825365",
+        "bytes": 12926824,
+        "requested_wells": [
+          "3a86fe8d",
+          "3aaa2b30",
+          "3ac16ad0",
+          "3b21ea64"
+        ],
+        "build_elapsed_seconds": 6.715218999999706,
+        "total_elapsed_seconds": 6.987635700000283,
+        "reused": false,
+        "audit": {
+          "rows": 22854,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 22854,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 45,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0045.parquet",
+        "sha256": "00fda83b1f0cb309603d077ae6358beb0f9a413b68c825baf9b69136cfb89d27",
+        "bytes": 12046399,
+        "requested_wells": [
+          "3bbe1f5d",
+          "3bfee975",
+          "3c3dbcbc",
+          "3d96d897"
+        ],
+        "build_elapsed_seconds": 6.038022400000045,
+        "total_elapsed_seconds": 6.301093900000524,
+        "reused": false,
+        "audit": {
+          "rows": 21249,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 21249,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 46,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0046.parquet",
+        "sha256": "0e30f3ca9ec5ea3f48ec2a235ba95e17db80897e3539343ec2f004b29ddd7b0b",
+        "bytes": 10771667,
+        "requested_wells": [
+          "3df4b19e",
+          "3e011332",
+          "3e678ea7",
+          "3ef6372a"
+        ],
+        "build_elapsed_seconds": 6.027837599999657,
+        "total_elapsed_seconds": 6.259569200000442,
+        "reused": false,
+        "audit": {
+          "rows": 19296,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 19296,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 47,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0047.parquet",
+        "sha256": "a9baf6db42db95c2c45e436651ce81b5f46a711e208a6800f7df957ccdf24dcd",
+        "bytes": 7575241,
+        "requested_wells": [
+          "3ef98781",
+          "3f603129",
+          "404c4384",
+          "4121c517"
+        ],
+        "build_elapsed_seconds": 4.471595899999556,
+        "total_elapsed_seconds": 4.6479529999996885,
+        "reused": false,
+        "audit": {
+          "rows": 13577,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 13577,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 48,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0048.parquet",
+        "sha256": "361b63b16889f00cc13b3b230e5a5af4b4e82e6a5a91e820d5c312dddb4a11e1",
+        "bytes": 8636253,
+        "requested_wells": [
+          "41fb0192",
+          "42669188",
+          "42c538a1",
+          "43b06c70"
+        ],
+        "build_elapsed_seconds": 4.868951599999491,
+        "total_elapsed_seconds": 5.066627600000174,
+        "reused": false,
+        "audit": {
+          "rows": 15380,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 15380,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 49,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0049.parquet",
+        "sha256": "3e299486b59ab0da75dfb34ddee0cb38c40c3941bcbde4edaeb63ecb8a9f06dd",
+        "bytes": 10757891,
+        "requested_wells": [
+          "43c7f85a",
+          "43e16325",
+          "44441e54",
+          "445af6c2"
+        ],
+        "build_elapsed_seconds": 6.129756100000122,
+        "total_elapsed_seconds": 6.3743072999996,
+        "reused": false,
+        "audit": {
+          "rows": 20096,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 20096,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 50,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0050.parquet",
+        "sha256": "088a07ecd47563ebb7373477d43ffbde211314fc7cf54fec232fc460ec307a81",
+        "bytes": 8742452,
+        "requested_wells": [
+          "4463446c",
+          "44a94013",
+          "45fb3e21",
+          "460f859e"
+        ],
+        "build_elapsed_seconds": 4.690148399999998,
+        "total_elapsed_seconds": 4.901189299999714,
+        "reused": false,
+        "audit": {
+          "rows": 15144,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 15144,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 51,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0051.parquet",
+        "sha256": "a70f0f8200060b8cbb7434baa00046cbf4582e7a8b448a49f31ac0350830ec27",
+        "bytes": 11129584,
+        "requested_wells": [
+          "4630ab92",
+          "463c38f2",
+          "4654e7de",
+          "466fc788"
+        ],
+        "build_elapsed_seconds": 6.023852799999986,
+        "total_elapsed_seconds": 6.287374499999714,
+        "reused": false,
+        "audit": {
+          "rows": 19403,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 19403,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 52,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0052.parquet",
+        "sha256": "8c2c79a3b2ecf3cff2ce797b4303ac33b6d0183b93af9f8a781797c0fbc8c917",
+        "bytes": 14047691,
+        "requested_wells": [
+          "46a301e9",
+          "46a7190b",
+          "46d24a09",
+          "46d41ff6"
+        ],
+        "build_elapsed_seconds": 7.421501800000442,
+        "total_elapsed_seconds": 7.738010799999756,
+        "reused": false,
+        "audit": {
+          "rows": 24791,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 24791,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 53,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0053.parquet",
+        "sha256": "a5e3c1b668d5191c1840e9e680653306b9027a4906794b39da1b074d81552ac2",
+        "bytes": 11524048,
+        "requested_wells": [
+          "46dfcfca",
+          "47222616",
+          "47ee27ab",
+          "481de5fc"
+        ],
+        "build_elapsed_seconds": 6.065945800000009,
+        "total_elapsed_seconds": 6.322118899999623,
+        "reused": false,
+        "audit": {
+          "rows": 20361,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 20361,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 54,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0054.parquet",
+        "sha256": "e71042e3eb1e0745e6155d1b0d6d91cdb4b200e8bb9afc7c9d42dc22b386d1dc",
+        "bytes": 8818890,
+        "requested_wells": [
+          "48c1f673",
+          "4936af16",
+          "493b5b31",
+          "49dbc14c"
+        ],
+        "build_elapsed_seconds": 4.902747099999942,
+        "total_elapsed_seconds": 5.120930600000065,
+        "reused": false,
+        "audit": {
+          "rows": 15451,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 15451,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 55,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0055.parquet",
+        "sha256": "e71f403a8789e47e11c7d16bece5552be07490ec68cce701c32c510969bbbfca",
+        "bytes": 9563151,
+        "requested_wells": [
+          "4a035ec2",
+          "4a335117",
+          "4a8ecc0b",
+          "4b462989"
+        ],
+        "build_elapsed_seconds": 5.427804699999797,
+        "total_elapsed_seconds": 5.646900300000198,
+        "reused": false,
+        "audit": {
+          "rows": 16518,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 16518,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 56,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0056.parquet",
+        "sha256": "169eface96163c92e4971d659f74a454a44fb222fa39a681fa477d85ba442bf6",
+        "bytes": 12990767,
+        "requested_wells": [
+          "4b831d20",
+          "4c2208f5",
+          "4c3168cf",
+          "4c3df468"
+        ],
+        "build_elapsed_seconds": 6.987053999999262,
+        "total_elapsed_seconds": 7.293967499999781,
+        "reused": false,
+        "audit": {
+          "rows": 22422,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 22422,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 57,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0057.parquet",
+        "sha256": "8d8a64a171ccdd6045028943808d1e2a13e7b985328a79d1677fc7d3b2eff974",
+        "bytes": 11488266,
+        "requested_wells": [
+          "4caa7289",
+          "4cd1ac61",
+          "4cecf7b3",
+          "4ddde4c1"
+        ],
+        "build_elapsed_seconds": 6.300679300000411,
+        "total_elapsed_seconds": 6.574717700000292,
+        "reused": false,
+        "audit": {
+          "rows": 20376,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 20376,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 58,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0058.parquet",
+        "sha256": "8cf808acd0ec560f2edbfc2fe65f78be3896784ac572c70c5022011c5acdfb46",
+        "bytes": 10510610,
+        "requested_wells": [
+          "4e050c92",
+          "4ed93db6",
+          "4f3eb9e9",
+          "4f4ac5ce"
+        ],
+        "build_elapsed_seconds": 5.601479599999948,
+        "total_elapsed_seconds": 5.855518800000027,
+        "reused": false,
+        "audit": {
+          "rows": 18221,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 18221,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 59,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0059.parquet",
+        "sha256": "661de2a908dd66fab8ff26bb7ce281df712f9ead2f6810e9cf3f180f9ae4a4ca",
+        "bytes": 13270401,
+        "requested_wells": [
+          "4f4afcc6",
+          "4f69febf",
+          "4fbe9c06",
+          "504c8b08"
+        ],
+        "build_elapsed_seconds": 7.017945700000382,
+        "total_elapsed_seconds": 7.31871449999926,
+        "reused": false,
+        "audit": {
+          "rows": 23759,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 23759,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 60,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0060.parquet",
+        "sha256": "3e0ec1e6d599ec1b14ef1da4e4f1204f20bc10540c63ced375ce46af833d73fc",
+        "bytes": 10781856,
+        "requested_wells": [
+          "511e1db0",
+          "512943b2",
+          "5138a660",
+          "516088b7"
+        ],
+        "build_elapsed_seconds": 5.99889979999989,
+        "total_elapsed_seconds": 6.253814299999249,
+        "reused": false,
+        "audit": {
+          "rows": 19054,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 19054,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 61,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0061.parquet",
+        "sha256": "7bc61a44bd6e499adef24297670e7534ea742493aecaa6f2d0d21d987c3ffaef",
+        "bytes": 9350226,
+        "requested_wells": [
+          "521a7819",
+          "5254b6db",
+          "529e88ca",
+          "52f1e77a"
+        ],
+        "build_elapsed_seconds": 5.2488827000006495,
+        "total_elapsed_seconds": 5.473397100000511,
+        "reused": false,
+        "audit": {
+          "rows": 16333,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 16333,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 62,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0062.parquet",
+        "sha256": "fb10efe17f009e1b5128db876140d34f3d9f12a80e52750f25d319b2bc9c82ec",
+        "bytes": 13674893,
+        "requested_wells": [
+          "5305524b",
+          "53134831",
+          "5397ceb1",
+          "53f23031"
+        ],
+        "build_elapsed_seconds": 7.213821999999709,
+        "total_elapsed_seconds": 7.509573599999385,
+        "reused": false,
+        "audit": {
+          "rows": 23829,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 23829,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 63,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0063.parquet",
+        "sha256": "6f6a9109a18fbe793019b9f9bb702a46bf2cca5f796c1bcc2087c6bdbf7358f5",
+        "bytes": 11261142,
+        "requested_wells": [
+          "543198e8",
+          "54753541",
+          "54a7e3c2",
+          "5542c301"
+        ],
+        "build_elapsed_seconds": 6.222380800000792,
+        "total_elapsed_seconds": 6.493469000000005,
+        "reused": false,
+        "audit": {
+          "rows": 20275,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 20275,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 64,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0064.parquet",
+        "sha256": "bf089d6ecd1f2d87c7304465cb6448a3c5079238485127c6511e17ef7932882f",
+        "bytes": 11778941,
+        "requested_wells": [
+          "5567d551",
+          "55efee7f",
+          "5663b2b7",
+          "5693dde2"
+        ],
+        "build_elapsed_seconds": 6.415268199999446,
+        "total_elapsed_seconds": 6.690359400000489,
+        "reused": false,
+        "audit": {
+          "rows": 20150,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 20150,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 65,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0065.parquet",
+        "sha256": "7070e4a7fb9be01bc1ec2ee2581d3d2ee40f32cab4058e3dede71bd235b080cf",
+        "bytes": 11957111,
+        "requested_wells": [
+          "56b00794",
+          "57796579",
+          "577eec7c",
+          "57f05c51"
+        ],
+        "build_elapsed_seconds": 6.290880900000047,
+        "total_elapsed_seconds": 6.577285899999879,
+        "reused": false,
+        "audit": {
+          "rows": 21265,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 21265,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 66,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0066.parquet",
+        "sha256": "ef7a28f77e70d8ace1cf8f1487d6228577fdffe35edb7db304caa3c8b3bf2fe3",
+        "bytes": 11250301,
+        "requested_wells": [
+          "58850d2c",
+          "58fa8486",
+          "591cc951",
+          "593876b6"
+        ],
+        "build_elapsed_seconds": 5.895038299999214,
+        "total_elapsed_seconds": 6.161329499999738,
+        "reused": false,
+        "audit": {
+          "rows": 18921,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 18921,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 67,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0067.parquet",
+        "sha256": "de1c46ac395392df4342b924a4eb3d36c8f94cae65b56c9cb4858518bc68e80b",
+        "bytes": 10820050,
+        "requested_wells": [
+          "59f8b2e8",
+          "5a1a8fd8",
+          "5a5269a9",
+          "5a5d1982"
+        ],
+        "build_elapsed_seconds": 6.017913800000315,
+        "total_elapsed_seconds": 6.269006399999853,
+        "reused": false,
+        "audit": {
+          "rows": 19414,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 19414,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 68,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0068.parquet",
+        "sha256": "620ad8d93aeeb01bfc922c06c8e218d1dacc6bd81b085bf6353e4faed08951a8",
+        "bytes": 9354149,
+        "requested_wells": [
+          "5a63b5d1",
+          "5aa03df7",
+          "5aa403d0",
+          "5aef5c6c"
+        ],
+        "build_elapsed_seconds": 5.434416600000077,
+        "total_elapsed_seconds": 5.66332440000042,
+        "reused": false,
+        "audit": {
+          "rows": 17327,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 17327,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 69,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0069.parquet",
+        "sha256": "6cfbe8f37f162267bb578661decbd69e4d59f1334ce2c9052a91b340e411fa7e",
+        "bytes": 9948861,
+        "requested_wells": [
+          "5b7b6324",
+          "5bd25f59",
+          "5beded95",
+          "5cb483ac"
+        ],
+        "build_elapsed_seconds": 5.546351999999388,
+        "total_elapsed_seconds": 5.780616499999269,
+        "reused": false,
+        "audit": {
+          "rows": 17683,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 17683,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 70,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0070.parquet",
+        "sha256": "5f104e590ed5155148432607344c201945d4e887e9b0f4bd381b0ec8dc624e35",
+        "bytes": 11564956,
+        "requested_wells": [
+          "5cdd8dbc",
+          "5d11dfb5",
+          "5d7198fd",
+          "5def1ce5"
+        ],
+        "build_elapsed_seconds": 6.164547599999423,
+        "total_elapsed_seconds": 6.439840499999264,
+        "reused": false,
+        "audit": {
+          "rows": 19716,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 19716,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 71,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0071.parquet",
+        "sha256": "efc0f664fd4206bdc5f38a2d4ea22285773db72adb72111bae22dd789f6ccb79",
+        "bytes": 12311064,
+        "requested_wells": [
+          "5eae34a8",
+          "5f4d2a52",
+          "5f6756c5",
+          "5f75f796"
+        ],
+        "build_elapsed_seconds": 6.684575000000223,
+        "total_elapsed_seconds": 6.9888733999996475,
+        "reused": false,
+        "audit": {
+          "rows": 21622,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 21622,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 72,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0072.parquet",
+        "sha256": "c34bec1cb97061328ed5ef866e3fce930917f31d3b39b821f14aff0b7f91f26f",
+        "bytes": 9026708,
+        "requested_wells": [
+          "5fb1c15f",
+          "5fffa282",
+          "60e37807",
+          "61f27424"
+        ],
+        "build_elapsed_seconds": 5.5212861999998495,
+        "total_elapsed_seconds": 5.761028900000383,
+        "reused": false,
+        "audit": {
+          "rows": 15980,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 15980,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 73,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0073.parquet",
+        "sha256": "96c9334d6299a20796bf6af114b0bb6713bf99a08cf97e88de383358d05a9456",
+        "bytes": 10152927,
+        "requested_wells": [
+          "62569ae3",
+          "62a6f539",
+          "633774dc",
+          "63559d57"
+        ],
+        "build_elapsed_seconds": 5.71013049999965,
+        "total_elapsed_seconds": 5.9587255000005825,
+        "reused": false,
+        "audit": {
+          "rows": 17583,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 17583,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 74,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0074.parquet",
+        "sha256": "0d137c34e38f558898c265a38b4d08d4b5e234fa5e192c715f3d2e40f75a1291",
+        "bytes": 8380661,
+        "requested_wells": [
+          "647f2a41",
+          "65156b96",
+          "653612bc",
+          "656a067b"
+        ],
+        "build_elapsed_seconds": 4.757747800000288,
+        "total_elapsed_seconds": 4.961503799999264,
+        "reused": false,
+        "audit": {
+          "rows": 14758,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 14758,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 75,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0075.parquet",
+        "sha256": "ca07144fc844f62846f73f9493ab020e43a2fe408cf17e9b5364c0b0e87f02ba",
+        "bytes": 13447556,
+        "requested_wells": [
+          "65a5466a",
+          "660d9546",
+          "6767c111",
+          "67847288"
+        ],
+        "build_elapsed_seconds": 6.7373460999997405,
+        "total_elapsed_seconds": 7.0309861000005185,
+        "reused": false,
+        "audit": {
+          "rows": 23627,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 23627,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 76,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0076.parquet",
+        "sha256": "4f03fb843b2bcbe22175d6a868a252ec00225edba0e1ac8663a8cab1db5d057d",
+        "bytes": 12957747,
+        "requested_wells": [
+          "67a8da4a",
+          "684a6fc1",
+          "698930d1",
+          "699ea575"
+        ],
+        "build_elapsed_seconds": 7.144029000000046,
+        "total_elapsed_seconds": 7.419670000000224,
+        "reused": false,
+        "audit": {
+          "rows": 23590,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 23590,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 77,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0077.parquet",
+        "sha256": "3848ba407b44a206a38791511200362e12a816155f49ad257db47a4073dc3f26",
+        "bytes": 10204028,
+        "requested_wells": [
+          "69c1bdad",
+          "69e41fa6",
+          "6a0ff78e",
+          "6a8fa194"
+        ],
+        "build_elapsed_seconds": 5.564009400000032,
+        "total_elapsed_seconds": 5.8002205000002505,
+        "reused": false,
+        "audit": {
+          "rows": 17968,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 17968,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 78,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0078.parquet",
+        "sha256": "06c8d2e7a73cf87ee213d9598f30158f1110645f644b3a92232ed5f07ef07e1f",
+        "bytes": 11194110,
+        "requested_wells": [
+          "6ae68655",
+          "6d1d74e1",
+          "6d590e26",
+          "6d6d93af"
+        ],
+        "build_elapsed_seconds": 5.992044100000385,
+        "total_elapsed_seconds": 6.243176299999504,
+        "reused": false,
+        "audit": {
+          "rows": 19725,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 19725,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 79,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0079.parquet",
+        "sha256": "9c4128b54b1f194c477cd57b8adbe6aad9bb42179b23a4ffc06f6716577bfe1c",
+        "bytes": 14056879,
+        "requested_wells": [
+          "6dbe4b60",
+          "6e6d122c",
+          "6e9ccd38",
+          "6ea22614"
+        ],
+        "build_elapsed_seconds": 7.129170399999566,
+        "total_elapsed_seconds": 7.426177100000132,
+        "reused": false,
+        "audit": {
+          "rows": 24533,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 24533,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 80,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0080.parquet",
+        "sha256": "a2021e612597f5cfcd941706b6e9195368a00b39fa07ba9a88a397fcabedfdfb",
+        "bytes": 15573457,
+        "requested_wells": [
+          "6ede926a",
+          "708caea9",
+          "70925e23",
+          "70e1788b"
+        ],
+        "build_elapsed_seconds": 8.178772499999468,
+        "total_elapsed_seconds": 8.506781600000068,
+        "reused": false,
+        "audit": {
+          "rows": 26718,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 26718,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 81,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0081.parquet",
+        "sha256": "9ecc10b8936d60fa13b84b9b4047f1b19cf68f8d19747fc8187ae691c0e26a44",
+        "bytes": 10861149,
+        "requested_wells": [
+          "71642c7d",
+          "71ccf778",
+          "7224331b",
+          "722cf0d8"
+        ],
+        "build_elapsed_seconds": 5.510733600000094,
+        "total_elapsed_seconds": 5.754687200000262,
+        "reused": false,
+        "audit": {
+          "rows": 18552,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 18552,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 82,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0082.parquet",
+        "sha256": "07f30919dda74a6a81667247f9725f56afd243780c96046944a50b45a1831479",
+        "bytes": 11647047,
+        "requested_wells": [
+          "7256229b",
+          "726f3dc2",
+          "7271dd80",
+          "727a3a10"
+        ],
+        "build_elapsed_seconds": 6.1370363000005455,
+        "total_elapsed_seconds": 6.389100999999755,
+        "reused": false,
+        "audit": {
+          "rows": 20875,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 20875,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 83,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0083.parquet",
+        "sha256": "a1257c76469f784ed5512fe587cec055a08ab2fee6f7a9d6c6bd11c19f3fd978",
+        "bytes": 11629641,
+        "requested_wells": [
+          "729665c0",
+          "729e9750",
+          "729f4217",
+          "72dd8501"
+        ],
+        "build_elapsed_seconds": 5.982014000000163,
+        "total_elapsed_seconds": 6.27341559999968,
+        "reused": false,
+        "audit": {
+          "rows": 21570,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 21570,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 84,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0084.parquet",
+        "sha256": "3796feac329774958d78053b9968e2bbde0d17205a7949aa7d6e57fff8505cfd",
+        "bytes": 10882192,
+        "requested_wells": [
+          "73348914",
+          "739a914f",
+          "73b1447d",
+          "74b6186b"
+        ],
+        "build_elapsed_seconds": 5.693255899999713,
+        "total_elapsed_seconds": 5.9339815000003,
+        "reused": false,
+        "audit": {
+          "rows": 18801,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 18801,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 85,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0085.parquet",
+        "sha256": "1042970c0437748f49b9eb88cf5c07f56dff29eeebfaf27e4d13b5218871ba89",
+        "bytes": 11257014,
+        "requested_wells": [
+          "75c20ec7",
+          "75cd5f11",
+          "75d20a82",
+          "76201745"
+        ],
+        "build_elapsed_seconds": 5.752301299999999,
+        "total_elapsed_seconds": 6.020354500000394,
+        "reused": false,
+        "audit": {
+          "rows": 19822,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 19822,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 86,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0086.parquet",
+        "sha256": "e602fadf3d0cfa43f1b57c65572d3facef74f05f3fd8bc31a2f6fcba15ab3786",
+        "bytes": 10547792,
+        "requested_wells": [
+          "764072a5",
+          "77b0d905",
+          "77e4821c",
+          "7850c72e"
+        ],
+        "build_elapsed_seconds": 5.99867870000071,
+        "total_elapsed_seconds": 6.237196800000675,
+        "reused": false,
+        "audit": {
+          "rows": 18013,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 18013,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 87,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0087.parquet",
+        "sha256": "516255d8555988bfcc36ee93c2ff831231c5b215788d895af6abf17529143c8a",
+        "bytes": 11402331,
+        "requested_wells": [
+          "78a4a386",
+          "79507629",
+          "796dbd4c",
+          "7987f2f2"
+        ],
+        "build_elapsed_seconds": 6.19157770000038,
+        "total_elapsed_seconds": 6.443130099999507,
+        "reused": false,
+        "audit": {
+          "rows": 20374,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 20374,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 88,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0088.parquet",
+        "sha256": "ab972fbb99a8785cdd4dfdb0a210316d716101627484cd781ded6a91004da281",
+        "bytes": 9096718,
+        "requested_wells": [
+          "7993a768",
+          "7a5660b0",
+          "7acda2df",
+          "7b2c7b3c"
+        ],
+        "build_elapsed_seconds": 5.3267589999995835,
+        "total_elapsed_seconds": 5.555370000000039,
+        "reused": false,
+        "audit": {
+          "rows": 16160,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 16160,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 89,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0089.parquet",
+        "sha256": "032d1b5c17c7c21ffbdf028d77a84b8868cc2d60cacde95ac748bb35015296b1",
+        "bytes": 10098800,
+        "requested_wells": [
+          "7b38844c",
+          "7bb17b96",
+          "7c607683",
+          "7cbbd047"
+        ],
+        "build_elapsed_seconds": 5.631593800000701,
+        "total_elapsed_seconds": 5.871856500000831,
+        "reused": false,
+        "audit": {
+          "rows": 18120,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 18120,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 90,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0090.parquet",
+        "sha256": "434223e1089129dbfb91905fc0d157c0d72365992bd1b343c35de5639898ba32",
+        "bytes": 11392086,
+        "requested_wells": [
+          "7cd4bb31",
+          "7d50373e",
+          "7d57c75d",
+          "7e208414"
+        ],
+        "build_elapsed_seconds": 6.035549199999878,
+        "total_elapsed_seconds": 6.289622400000553,
+        "reused": false,
+        "audit": {
+          "rows": 20192,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 20192,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 91,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0091.parquet",
+        "sha256": "e396605d0fc777f39195a439bf6db28c115d6fdab71e027068ddbba24db0ad90",
+        "bytes": 11537834,
+        "requested_wells": [
+          "7e721392",
+          "7ff89f8f",
+          "8050c789",
+          "807f0298"
+        ],
+        "build_elapsed_seconds": 6.182733599999665,
+        "total_elapsed_seconds": 6.453453400000399,
+        "reused": false,
+        "audit": {
+          "rows": 20335,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 20335,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 92,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0092.parquet",
+        "sha256": "9736618b8e4ceccec5e0eb22629936c6c53ef67c6d413fde747af39f6e48c19b",
+        "bytes": 10975207,
+        "requested_wells": [
+          "811f52b3",
+          "81bf5923",
+          "81fc01c6",
+          "8255c867"
+        ],
+        "build_elapsed_seconds": 5.556747599999653,
+        "total_elapsed_seconds": 5.800506700000369,
+        "reused": false,
+        "audit": {
+          "rows": 18877,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 18877,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 93,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0093.parquet",
+        "sha256": "759922703d2003b41d423597c6599f2382c33948e207b444f7972fe2b408494a",
+        "bytes": 11244938,
+        "requested_wells": [
+          "82aab6d2",
+          "82fcf37c",
+          "833af382",
+          "8382f4b6"
+        ],
+        "build_elapsed_seconds": 5.809518600000047,
+        "total_elapsed_seconds": 6.049779899999521,
+        "reused": false,
+        "audit": {
+          "rows": 20749,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 20749,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 94,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0094.parquet",
+        "sha256": "8a248cba60116b96b6d3d916a664195747490f22ebcc6c9d8cbe170c0efabfe1",
+        "bytes": 10224975,
+        "requested_wells": [
+          "84633df4",
+          "8478df29",
+          "84815d5a",
+          "84c3b497"
+        ],
+        "build_elapsed_seconds": 5.341916999999739,
+        "total_elapsed_seconds": 5.584637899999507,
+        "reused": false,
+        "audit": {
+          "rows": 18788,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 18788,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 95,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0095.parquet",
+        "sha256": "8652530a0c36583b7312b1c89f0d34643aeb05bdb5417949e8fc791ebca85910",
+        "bytes": 13517836,
+        "requested_wells": [
+          "85380836",
+          "8612b37f",
+          "861e71df",
+          "86454a6f"
+        ],
+        "build_elapsed_seconds": 6.807083500000772,
+        "total_elapsed_seconds": 7.105590599999232,
+        "reused": false,
+        "audit": {
+          "rows": 24447,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 24447,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 96,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0096.parquet",
+        "sha256": "27fa154c1ee6c38a25afc50c02710c19cf83e0681a2defcbc5d2332718bf3f8a",
+        "bytes": 10563938,
+        "requested_wells": [
+          "8648abae",
+          "865033f8",
+          "87695469",
+          "877ed19c"
+        ],
+        "build_elapsed_seconds": 5.698752899999818,
+        "total_elapsed_seconds": 5.928229899999678,
+        "reused": false,
+        "audit": {
+          "rows": 18512,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 18512,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 97,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0097.parquet",
+        "sha256": "18b05f542aaa635c5aee4213e7519a0be568b6300e618e27410634ce71d9d4e5",
+        "bytes": 12582426,
+        "requested_wells": [
+          "87aa3730",
+          "884ecb5f",
+          "8902c3f6",
+          "896d15b9"
+        ],
+        "build_elapsed_seconds": 5.957784199999878,
+        "total_elapsed_seconds": 6.23374479999984,
+        "reused": false,
+        "audit": {
+          "rows": 21569,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 21569,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 98,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0098.parquet",
+        "sha256": "1d066858603172c5476249bf80eda50bb4281ca55f214e341aba8293b67b80e7",
+        "bytes": 12950347,
+        "requested_wells": [
+          "8995c945",
+          "89969c7a",
+          "89f1085d",
+          "89f36adf"
+        ],
+        "build_elapsed_seconds": 6.51868420000028,
+        "total_elapsed_seconds": 6.786613899999793,
+        "reused": false,
+        "audit": {
+          "rows": 22957,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 22957,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 99,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0099.parquet",
+        "sha256": "4c34f1635ab22c6e5d942de89a4cc586fe107726a38f6aa5d0c0cf15eea2035d",
+        "bytes": 8654363,
+        "requested_wells": [
+          "89fdb2f2",
+          "8a3da6d1",
+          "8a89da23",
+          "8a9c8932"
+        ],
+        "build_elapsed_seconds": 4.573792600000161,
+        "total_elapsed_seconds": 4.774575399999776,
+        "reused": false,
+        "audit": {
+          "rows": 15222,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 15222,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 100,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0100.parquet",
+        "sha256": "c3b4fbdc2bbb4c55284becd52839fd8e98076ab622805be67c8df27367f42219",
+        "bytes": 9967054,
+        "requested_wells": [
+          "8ac2f237",
+          "8b12bab6",
+          "8b5be31b",
+          "8b95d6d1"
+        ],
+        "build_elapsed_seconds": 5.40339799999947,
+        "total_elapsed_seconds": 5.638357800000449,
+        "reused": false,
+        "audit": {
+          "rows": 17956,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 17956,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 101,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0101.parquet",
+        "sha256": "308184311d586e4c588facf87a60c404f735ba10d99d454a5c84114af2a25f8d",
+        "bytes": 11709012,
+        "requested_wells": [
+          "8b9d8326",
+          "8bb9c1e6",
+          "8bda1a11",
+          "8bfa881d"
+        ],
+        "build_elapsed_seconds": 5.764216999999917,
+        "total_elapsed_seconds": 6.044392699999662,
+        "reused": false,
+        "audit": {
+          "rows": 20779,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 20779,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 102,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0102.parquet",
+        "sha256": "b72e2cada4fa7c7bf339233231fcd4bd5ee2f016978b5eba671ab41f4d7355b9",
+        "bytes": 11170591,
+        "requested_wells": [
+          "8c167025",
+          "8c8348e8",
+          "8cc21f01",
+          "8cc800b3"
+        ],
+        "build_elapsed_seconds": 6.01769559999957,
+        "total_elapsed_seconds": 6.277251700000306,
+        "reused": false,
+        "audit": {
+          "rows": 19876,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 19876,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 103,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0103.parquet",
+        "sha256": "a98e9e3dbfea52ee8bf0f8c68892f1443b649704dcf9037a3e07db097e1e56c4",
+        "bytes": 10522894,
+        "requested_wells": [
+          "8d5d46d7",
+          "8d92cb49",
+          "8f201368",
+          "90386ee4"
+        ],
+        "build_elapsed_seconds": 5.6836386000004495,
+        "total_elapsed_seconds": 5.928899300000012,
+        "reused": false,
+        "audit": {
+          "rows": 19533,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 19533,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 104,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0104.parquet",
+        "sha256": "50a144195c54a8c93587675dc0f3d0b4a7f1ed2ad1bb6abe944ee3ae6abfee77",
+        "bytes": 12030371,
+        "requested_wells": [
+          "91abc4c7",
+          "91b301ce",
+          "91db7070",
+          "925a7cd1"
+        ],
+        "build_elapsed_seconds": 5.959546799999771,
+        "total_elapsed_seconds": 6.223065299999689,
+        "reused": false,
+        "audit": {
+          "rows": 21008,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 21008,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 105,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0105.parquet",
+        "sha256": "a022259c8ef95b4b201e25dabd83d8a8446182d30760c1f83ed29f82be7f09ac",
+        "bytes": 8063856,
+        "requested_wells": [
+          "9283ae69",
+          "9298ad5b",
+          "9314ff13",
+          "93209a3d"
+        ],
+        "build_elapsed_seconds": 4.333628399999725,
+        "total_elapsed_seconds": 4.518738000000667,
+        "reused": false,
+        "audit": {
+          "rows": 14780,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 14780,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 106,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0106.parquet",
+        "sha256": "40f02631ecb4f37e09c6113a56eaccb26f2f2ae5e00623d90cacae304cdb6c03",
+        "bytes": 8581984,
+        "requested_wells": [
+          "939d9c34",
+          "93f5d2e6",
+          "940a48d9",
+          "940e709a"
+        ],
+        "build_elapsed_seconds": 5.200137300000279,
+        "total_elapsed_seconds": 5.406042499999785,
+        "reused": false,
+        "audit": {
+          "rows": 16103,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 16103,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 107,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0107.parquet",
+        "sha256": "62123c63ac4db8ff83d27f88014866815896d89ee8533031239d6221599c1b7e",
+        "bytes": 8545917,
+        "requested_wells": [
+          "9426ec1e",
+          "94467f50",
+          "944f36b9",
+          "94d813a4"
+        ],
+        "build_elapsed_seconds": 4.493162800000391,
+        "total_elapsed_seconds": 4.687557500000366,
+        "reused": false,
+        "audit": {
+          "rows": 15044,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 15044,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 108,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0108.parquet",
+        "sha256": "14842b865fe07c156ebd55e7b119ccbbf23241b3f3ceb084b531cbf98abae532",
+        "bytes": 12764193,
+        "requested_wells": [
+          "95b559e7",
+          "95c8427f",
+          "96936c22",
+          "96ae5806"
+        ],
+        "build_elapsed_seconds": 6.939636899999641,
+        "total_elapsed_seconds": 7.2171957000000475,
+        "reused": false,
+        "audit": {
+          "rows": 22407,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 22407,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 109,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0109.parquet",
+        "sha256": "635eee63d04cf5bf9c3286f053c8ec8330161359096f1359f75a8172c51dc27c",
+        "bytes": 10362003,
+        "requested_wells": [
+          "96b7eea1",
+          "9719aa04",
+          "974802e7",
+          "97cd5bf9"
+        ],
+        "build_elapsed_seconds": 5.338896600000226,
+        "total_elapsed_seconds": 5.571699000000081,
+        "reused": false,
+        "audit": {
+          "rows": 18495,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 18495,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 110,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0110.parquet",
+        "sha256": "01cb0be8c43f8665690301436a8cee6fe6c379b5fa7fc7323b3f277a510f1841",
+        "bytes": 10803017,
+        "requested_wells": [
+          "98177ced",
+          "9896fc0b",
+          "98bc6f66",
+          "992c99e8"
+        ],
+        "build_elapsed_seconds": 5.471528099999887,
+        "total_elapsed_seconds": 5.703351999999541,
+        "reused": false,
+        "audit": {
+          "rows": 19334,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 19334,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 111,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0111.parquet",
+        "sha256": "e3f27aaa23c7eada30aea58ceb1d7982117fc3b19216290ed37cedd7062a8f0a",
+        "bytes": 9139186,
+        "requested_wells": [
+          "992ce078",
+          "99529c45",
+          "995ff498",
+          "999daf80"
+        ],
+        "build_elapsed_seconds": 5.115190800000164,
+        "total_elapsed_seconds": 5.32593420000012,
+        "reused": false,
+        "audit": {
+          "rows": 16809,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 16809,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 112,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0112.parquet",
+        "sha256": "010beab8129683367ea04568f20961f8681d95c7ddd38ae0f72e663bbdf5796c",
+        "bytes": 12401403,
+        "requested_wells": [
+          "9a6b0392",
+          "9a8ae0d6",
+          "9a95e33f",
+          "9ab94eeb"
+        ],
+        "build_elapsed_seconds": 5.992107800000667,
+        "total_elapsed_seconds": 6.266414500000792,
+        "reused": false,
+        "audit": {
+          "rows": 21438,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 21438,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 113,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0113.parquet",
+        "sha256": "ac5513cc086cdeead121d81c6934535eda8483f3a9a0b0e7d93797e31cd8c04f",
+        "bytes": 10586793,
+        "requested_wells": [
+          "9ad5410a",
+          "9ae248be",
+          "9af1ffd0",
+          "9b5b61c1"
+        ],
+        "build_elapsed_seconds": 5.551436299999295,
+        "total_elapsed_seconds": 5.78874949999954,
+        "reused": false,
+        "audit": {
+          "rows": 18533,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 18533,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 114,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0114.parquet",
+        "sha256": "188b294dd9e842e780369272594e83476a2f549ecad6fc607df09069b2e99ca2",
+        "bytes": 14339924,
+        "requested_wells": [
+          "9b9e3b49",
+          "9bd2bba3",
+          "9c211c53",
+          "9c350a6a"
+        ],
+        "build_elapsed_seconds": 7.72905449999962,
+        "total_elapsed_seconds": 8.014832100000604,
+        "reused": false,
+        "audit": {
+          "rows": 25874,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 25874,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 115,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0115.parquet",
+        "sha256": "53c0f472b997ee2816645647d93496da72034c2cf60a7600901041d9ba805825",
+        "bytes": 9087015,
+        "requested_wells": [
+          "9c8375f7",
+          "9d072e4c",
+          "9d3ec64c",
+          "9d4272e3"
+        ],
+        "build_elapsed_seconds": 5.052641799999947,
+        "total_elapsed_seconds": 5.268745399999716,
+        "reused": false,
+        "audit": {
+          "rows": 16291,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 16291,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 116,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0116.parquet",
+        "sha256": "6789dc4af929c2a20dff7aba59e4f6ec81af85fa9f71c19fe83e1671ba3fab2e",
+        "bytes": 13459364,
+        "requested_wells": [
+          "9d5e14d4",
+          "9da441ba",
+          "9dede370",
+          "9def2eb2"
+        ],
+        "build_elapsed_seconds": 6.602375499999653,
+        "total_elapsed_seconds": 6.9048437999999805,
+        "reused": false,
+        "audit": {
+          "rows": 23483,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 23483,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 117,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0117.parquet",
+        "sha256": "1b476f52ce25499d2f8115708906ee142a2bb94a0c7c75d5a828399e1ff83051",
+        "bytes": 10019515,
+        "requested_wells": [
+          "9df1b1f9",
+          "9dfff011",
+          "9e3e364d",
+          "9efc812e"
+        ],
+        "build_elapsed_seconds": 5.179199100000005,
+        "total_elapsed_seconds": 5.414109700000154,
+        "reused": false,
+        "audit": {
+          "rows": 17760,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 17760,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 118,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0118.parquet",
+        "sha256": "1784c773eba84812aa8a6b323eca65951fa6c6b61995153f9b23e73c7df61953",
+        "bytes": 11322038,
+        "requested_wells": [
+          "9f0c7bae",
+          "9ffce529",
+          "a0383629",
+          "a056d01e"
+        ],
+        "build_elapsed_seconds": 5.645542199999909,
+        "total_elapsed_seconds": 5.903171800000564,
+        "reused": false,
+        "audit": {
+          "rows": 20143,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 20143,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 119,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0119.parquet",
+        "sha256": "5d68c1b12194e499bf6fdf5d1300643da444f1ccfe23558e5be68d8e136b19bd",
+        "bytes": 9517094,
+        "requested_wells": [
+          "a08d9e63",
+          "a0b83014",
+          "a0e92ed6",
+          "a15bc102"
+        ],
+        "build_elapsed_seconds": 4.942858899999919,
+        "total_elapsed_seconds": 5.162213900000097,
+        "reused": false,
+        "audit": {
+          "rows": 16853,
+          "columns": 198,
+          "wells": 4,
+          "unique_ids": 16853,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      },
+      {
+        "part": 120,
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\train_parts\\part-0120.parquet",
+        "sha256": "b144e59649775ce954ad698f3aa9a9a651dbc66a000600c8f6c98670fc93a9ae",
+        "bytes": 8237804,
+        "requested_wells": [
+          "a247e7cf",
+          "a2e8e7f6",
+          "a3518960"
+        ],
+        "build_elapsed_seconds": 4.492476700000225,
+        "total_elapsed_seconds": 4.684665199999472,
+        "reused": false,
+        "audit": {
+          "rows": 15401,
+          "columns": 198,
+          "wells": 3,
+          "unique_ids": 15401,
+          "feature_count": 195,
+          "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+          "feature_contract_match": true,
+          "first_feature_mismatch": null,
+          "nan_count": 0,
+          "inf_count": 0,
+          "dtype_counts": {
+            "float32": 196,
+            "object": 2
+          },
+          "errors": []
+        }
+      }
+    ]
+  },
+  "test": {
+    "rows": 14151,
+    "columns": 197,
+    "wells": 3,
+    "unique_ids": 14151,
+    "feature_count": 195,
+    "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+    "feature_contract_match": true,
+    "first_feature_mismatch": null,
+    "nan_count": 0,
+    "inf_count": 0,
+    "dtype_counts": {
+      "float32": 195,
+      "object": 2
+    },
+    "errors": []
+  },
+  "test_elapsed_seconds": 3.2866033999998763,
+  "test_id_audit": {
+    "sample_rows": 14151,
+    "frame_rows": 14151,
+    "sample_unique_ids": 14151,
+    "frame_unique_ids": 14151,
+    "missing_ids": 0,
+    "extra_ids": 0,
+    "same_set": true,
+    "same_order": true
+  },
+  "test_output": {
+    "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_preprocessing\\test.parquet",
+    "bytes": 7911862,
+    "sha256": "e79f1ec81d1b68728f7e377c75c26704f372a74de777aebe1ffdc598fbbb24c6"
+  }
+}
