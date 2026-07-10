@@ -1,0 +1,205 @@
+{
+  "status": "pass",
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:09:58) [MSC v.1929 64 bit (AMD64)]",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.7.2",
+    "numba": "0.62.1",
+    "lightgbm": "4.6.0",
+    "catboost": "1.2.10",
+    "joblib": "1.5.2",
+    "optuna": "4.6.0",
+    "colorlog": "6.10.1",
+    "koolbox": "0.1.3"
+  },
+  "data": {
+    "dataset_path": "D:\\kaggle\\GOH II new\\raw_data",
+    "train_horizontal_wells": 483,
+    "train_typewells": 483,
+    "test_horizontal_wells": 3,
+    "test_typewells": 3,
+    "sample_submission_exists": true,
+    "sample_submission_rows": 14151,
+    "sample_submission_columns": [
+      "id",
+      "tvt"
+    ],
+    "train_pair_smoke": {
+      "horizontal_path": "D:\\kaggle\\GOH II new\\raw_data\\train\\000d7d20__horizontal_well.csv",
+      "horizontal_columns": [
+        "MD",
+        "X",
+        "Y",
+        "Z",
+        "ANCC",
+        "ASTNU",
+        "ASTNL",
+        "EGFDU",
+        "EGFDL",
+        "BUDA",
+        "TVT",
+        "GR",
+        "TVT_input"
+      ],
+      "horizontal_rows_read": 5,
+      "typewell_path": "D:\\kaggle\\GOH II new\\raw_data\\train\\000d7d20__typewell.csv",
+      "typewell_columns": [
+        "TVT",
+        "GR",
+        "Geology"
+      ],
+      "typewell_rows_read": 5
+    },
+    "test_pair_smoke": {
+      "horizontal_path": "D:\\kaggle\\GOH II new\\raw_data\\test\\000d7d20__horizontal_well.csv",
+      "horizontal_columns": [
+        "MD",
+        "X",
+        "Y",
+        "Z",
+        "GR",
+        "TVT_input"
+      ],
+      "horizontal_rows_read": 5,
+      "typewell_path": "D:\\kaggle\\GOH II new\\raw_data\\test\\000d7d20__typewell.csv",
+      "typewell_columns": [
+        "TVT",
+        "GR"
+      ],
+      "typewell_rows_read": 5
+    }
+  },
+  "aevion_models": [
+    {
+      "path": "D:\\kaggle\\input\\datasets\\ravaghi\\wellbore-geology-prediction-artifacts\\models\\lightgbm-1\\lgbmregressor_trainer_20260526182612.pkl",
+      "bytes": 129868987,
+      "sha256": "5b8c34db51508138826c682d9dc0787557f6bccdb9fbb858d3fad27dc0a84a39",
+      "class": "koolbox.trainer.trainer.Trainer",
+      "overall_score": 10.766785799946081,
+      "fold_scores": [
+        9.639739449993666,
+        11.204347916634662,
+        9.845405916451504,
+        11.674014896420868,
+        11.31190591963693
+      ],
+      "oof_shape": [
+        3783989
+      ],
+      "model_count": 5,
+      "feature_count": 195,
+      "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f"
+    },
+    {
+      "path": "D:\\kaggle\\input\\datasets\\ravaghi\\wellbore-geology-prediction-artifacts\\models\\lightgbm-2\\lgbmregressor_trainer_20260526190415.pkl",
+      "bytes": 170533627,
+      "sha256": "4384298a78736530f7b9b00a2908f9c8be478e5856b64cbc8f1f34a3d5889944",
+      "class": "koolbox.trainer.trainer.Trainer",
+      "overall_score": 10.485238926940431,
+      "fold_scores": [
+        9.46658313053839,
+        10.830967877928279,
+        9.541640850767845,
+        11.525874028041137,
+        10.903987053587308
+      ],
+      "oof_shape": [
+        3783989
+      ],
+      "model_count": 5,
+      "feature_count": 195,
+      "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f"
+    },
+    {
+      "path": "D:\\kaggle\\input\\datasets\\ravaghi\\wellbore-geology-prediction-artifacts\\models\\lightgbm-3\\lgbmregressor_trainer_20260526192806.pkl",
+      "bytes": 116643291,
+      "sha256": "053d458f382aa1bdc2f22525e13d7ecb3c6b20a7637144eb8b708ef005cef5be",
+      "class": "koolbox.trainer.trainer.Trainer",
+      "overall_score": 10.47332790043362,
+      "fold_scores": [
+        9.440967372355802,
+        10.76979974969844,
+        9.539696510535858,
+        11.455079065826874,
+        11.005497850272551
+      ],
+      "oof_shape": [
+        3783989
+      ],
+      "model_count": 5,
+      "feature_count": 195,
+      "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f"
+    },
+    {
+      "path": "D:\\kaggle\\input\\datasets\\ravaghi\\wellbore-geology-prediction-artifacts\\models\\catboost-1\\catboostregressor_trainer_20260526193740.pkl",
+      "bytes": 112686827,
+      "sha256": "5ea8b0705fae314bbd4194ee92c3eb5d2292ba761bd177b91ed898ac72ddf867",
+      "class": "koolbox.trainer.trainer.Trainer",
+      "overall_score": 10.575040956891591,
+      "fold_scores": [
+        9.753873437023763,
+        10.80825460121818,
+        9.548317660363415,
+        11.543571870223156,
+        11.080745949815642
+      ],
+      "oof_shape": [
+        3783989
+      ],
+      "model_count": 5,
+      "feature_count": 195,
+      "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f"
+    },
+    {
+      "path": "D:\\kaggle\\input\\datasets\\ravaghi\\wellbore-geology-prediction-artifacts\\models\\catboost-2\\catboostregressor_trainer_20260526194838.pkl",
+      "bytes": 116798779,
+      "sha256": "3abcc44faebd1f374320e5939b19f6a5e911f9b2ac75f55054dd860e37aca4f4",
+      "class": "koolbox.trainer.trainer.Trainer",
+      "overall_score": 10.555027391459404,
+      "fold_scores": [
+        9.814318421591885,
+        10.772469416724975,
+        9.508063916486375,
+        11.449819616894976,
+        11.09863585812093
+      ],
+      "oof_shape": [
+        3783989
+      ],
+      "model_count": 5,
+      "feature_count": 195,
+      "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f"
+    }
+  ],
+  "claude_models": [
+    {
+      "path": "D:\\kaggle\\input\\datasets\\fleongg\\rogii-claude-models-pub\\lgb0.pkl",
+      "bytes": 13006788,
+      "sha256": "a6451b3c42aeace6778e952b088287654946dca5412b818990d3f6b397e501e1",
+      "class": "lightgbm.sklearn.LGBMRegressor",
+      "feature_count": 196
+    },
+    {
+      "path": "D:\\kaggle\\input\\datasets\\fleongg\\rogii-claude-models-pub\\lgb1.pkl",
+      "bytes": 2086824,
+      "sha256": "4d61ab162af864bd3cfe37bde4421299746f28147faa3239e1ad14f15453f547",
+      "class": "lightgbm.sklearn.LGBMRegressor",
+      "feature_count": 196
+    },
+    {
+      "path": "D:\\kaggle\\input\\datasets\\fleongg\\rogii-claude-models-pub\\lgb2.pkl",
+      "bytes": 10840400,
+      "sha256": "1ee24121ecf455d904f3433bba49857d076fc33ca0b6b7a71ff9d538b3b8acf5",
+      "class": "lightgbm.sklearn.LGBMRegressor",
+      "feature_count": 196
+    }
+  ],
+  "errors": [],
+  "claude_features": {
+    "path": "D:\\kaggle\\input\\datasets\\fleongg\\rogii-claude-models-pub\\features.json",
+    "count": 196,
+    "sha256": "ea9042f88cb3d8716b83e40c5c5ecb39f8bc8fcfeb52edb40d1871cd99496308"
+  }
+}

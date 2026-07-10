@@ -1,0 +1,134 @@
+{
+  "status": "pass",
+  "created_local": "2026-07-10T17:53:28.656096+08:00",
+  "source": {
+    "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\stability_audit\\runs\\run_01\\submission_public_7x_exact.csv",
+    "bytes": 334775,
+    "sha256": "2ebc68819f77feb407e5bb854906cf10b90886f7c47026e5420b02588e715fec"
+  },
+  "submission": {
+    "path": "D:\\kaggle\\public_7x_replication\\submissions\\submission_public_7x_exact_20260710_175328.csv",
+    "bytes": 334775,
+    "sha256": "2ebc68819f77feb407e5bb854906cf10b90886f7c47026e5420b02588e715fec"
+  },
+  "golden": {
+    "path": "D:\\kaggle\\public_7x_replication\\golden\\aevion_kernel_output\\submission.csv",
+    "bytes": 334775,
+    "sha256": "2ebc68819f77feb407e5bb854906cf10b90886f7c47026e5420b02588e715fec"
+  },
+  "expected_public_sha256": "2ebc68819f77feb407e5bb854906cf10b90886f7c47026e5420b02588e715fec",
+  "checks": {
+    "source_hash_is_expected_public_hash": true,
+    "output_bytes_equal_source": true,
+    "output_bytes_equal_golden": true,
+    "output_hash_is_expected_public_hash": true,
+    "utf8_without_bom": true,
+    "no_null_bytes": true,
+    "lf_only": true,
+    "final_newline_present": true,
+    "header_bytes_exact": true,
+    "line_count_exact": true,
+    "csv_header_exact": true,
+    "csv_rows_exact": true,
+    "csv_width_valid": true,
+    "csv_numeric_valid": true,
+    "columns_exact": true,
+    "row_count_exact": true,
+    "ids_unique": true,
+    "id_order_exact": true,
+    "id_set_exact": true,
+    "id_format_valid": true,
+    "all_values_finite": true,
+    "three_test_wells": true,
+    "all_rows_are_hidden_targets": true,
+    "same_id_train_values_exact": true,
+    "well_contracts_pass": true,
+    "stability_manifest_pass": true,
+    "stability_gates_all_pass": true,
+    "three_stability_hashes_identical": true
+  },
+  "failed_checks": [],
+  "byte_audit": {
+    "bytes": 334775,
+    "sha256": "2ebc68819f77feb407e5bb854906cf10b90886f7c47026e5420b02588e715fec",
+    "utf8_bom": false,
+    "null_bytes": 0,
+    "lf_count": 14152,
+    "crlf_count": 0,
+    "bare_cr_count": 0,
+    "ends_with_lf": true,
+    "header_bytes_exact": true
+  },
+  "csv_parser_audit": {
+    "header": [
+      "id",
+      "tvt"
+    ],
+    "data_rows": 14151,
+    "bad_width_rows": 0,
+    "bad_numeric_rows": 0,
+    "whitespace_ids": 0
+  },
+  "pandas_audit": {
+    "columns": [
+      "id",
+      "tvt"
+    ],
+    "rows": 14151,
+    "unique_ids": 14151,
+    "duplicate_ids": 0,
+    "id_order_matches_sample": true,
+    "missing_ids": 0,
+    "extra_ids": 0,
+    "missing_id_examples": [],
+    "extra_id_examples": [],
+    "id_format_failures": 0,
+    "nan_values": 0,
+    "infinite_values": 0,
+    "tvt_min": 11587.05,
+    "tvt_max": 12240.01,
+    "tvt_mean": 11903.631252208324,
+    "tvt_std_population": 278.0246574599222,
+    "wells": 3,
+    "all_submission_rows_hidden": true,
+    "same_id_train_exact_rows": 14151,
+    "same_id_train_all_exact": true
+  },
+  "stability": {
+    "manifest": {
+      "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\stability_audit\\manifest.json",
+      "bytes": 9343,
+      "sha256": "d0e49c63c41fdb0f48aa8de104ef80cd1ffab8a0aa3066745bc82a09302b0918"
+    },
+    "runs": [
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\stability_audit\\runs\\run_01\\submission_public_7x_exact.csv",
+        "bytes": 334775,
+        "sha256": "2ebc68819f77feb407e5bb854906cf10b90886f7c47026e5420b02588e715fec"
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\stability_audit\\runs\\run_02\\submission_public_7x_exact.csv",
+        "bytes": 334775,
+        "sha256": "2ebc68819f77feb407e5bb854906cf10b90886f7c47026e5420b02588e715fec"
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\stability_audit\\runs\\run_03\\submission_public_7x_exact.csv",
+        "bytes": 334775,
+        "sha256": "2ebc68819f77feb407e5bb854906cf10b90886f7c47026e5420b02588e715fec"
+      }
+    ],
+    "gates": {
+      "minimum_independent_runs": true,
+      "blend_attenuation_is_exactly_0.45": true,
+      "post_guard_pairwise_max_abs_zero": true,
+      "all_final_files_byte_equal_golden": true
+    }
+  },
+  "per_well_audit": {
+    "path": "D:\\kaggle\\public_7x_replication\\submissions\\submission_well_audit_20260710_175328.csv",
+    "bytes": 527,
+    "sha256": "294c1505408cbaeed3fec7bfb0b13212f8a5a2dbc68ec738d3fe7785b9e62001"
+  },
+  "submission_note": "Exact byte replication of the public Aevion 7.159 kernel final output. No Kaggle upload was performed by this audit.",
+  "suggested_kaggle_message": "exact public 7.x replication sha 2ebc6881"
+}

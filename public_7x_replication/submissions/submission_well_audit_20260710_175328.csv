@@ -1,0 +1,4 @@
+well,submission_rows,test_rows,visible_prefix_rows,hidden_rows,all_submission_rows_hidden,row_indices_in_range,id_encodes_row_index,row_idx_min,row_idx_max,tvt_min,tvt_max,tvt_mean,same_id_train_rmse,same_id_train_max_abs
+000d7d20,3836,5278,1442,3836,True,True,True,1442,5277,11734.83,11750.03,11741.92443430657,0.0,0.0
+00bbac68,6014,7559,1545,6014,True,True,True,1545,7558,12189.820000000002,12240.01,12221.018145992683,0.0,0.0
+00e12e8b,4301,6384,2083,4301,True,True,True,2083,6383,11587.05,11616.64,11604.05965821902,0.0,0.0

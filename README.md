@@ -22,3 +22,9 @@ Core code:
 - `scripts/`
 - `src/goh_pipeline/`
 - `configs/`
+
+Exact public 7.x replication:
+
+- `public_7x_replication/README.md`
+- `public_7x_replication/PUBLIC_7X_EXECUTION_PLAN.md`
+- `public_7x_replication/scripts/`

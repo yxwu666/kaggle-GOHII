@@ -1,0 +1,436 @@
+{
+  "status": "pass",
+  "elapsed_seconds": 5.4424364999995305,
+  "script": {
+    "path": "D:\\kaggle\\public_7x_replication\\scripts\\run_stage4_sp45_chain.py",
+    "bytes": 25623,
+    "sha256": "e149313cff30679364e2e343fc7baaac01e92b0238161302f03d9a95184336fd"
+  },
+  "runtime": {
+    "notebook": {
+      "path": "D:\\kaggle\\public_7x_replication\\sources\\aevionlabs_public-score-rogii-lb-7-159.json",
+      "bytes": 412490,
+      "sha256": "b87db31d97db284d0926f049808856ea308d612c179d680c54b9220a5a09b719"
+    },
+    "runtime_cells": [
+      {
+        "index": 2,
+        "id": "d6d5342e",
+        "execution_count": 3,
+        "lines": 23,
+        "sha256": "6861386c8b970b5b0fc99094999e65ee30178a762a385676fe8762e012a6fe0e"
+      },
+      {
+        "index": 3,
+        "id": "55e2e4e7",
+        "execution_count": 4,
+        "lines": 9,
+        "sha256": "6e753f3b16520c541e4fa63e007d2ca1b76dd258df0e94bd2bfb4fcd4a14e94b"
+      },
+      {
+        "index": 4,
+        "id": "ec5d18d6",
+        "execution_count": 5,
+        "lines": 286,
+        "sha256": "cda57fc45bc27bd6ce88954a00b8cb6be4cf0d650b194813affe083eb7e2e96e"
+      }
+    ],
+    "postprocessing_cells": [
+      {
+        "index": 17,
+        "id": "f9218767",
+        "execution_count": 18,
+        "lines": 72,
+        "sha256": "1308ddd42dcb754c7a314d777d8168fdb5435e61c9b13c1ad2e00d4b3fc218fa"
+      },
+      {
+        "index": 18,
+        "id": "7941a648",
+        "execution_count": 19,
+        "lines": 1,
+        "sha256": "d8e12012bce728f73da21e2d8302aedc63f1676866a45ce130d13682ab6e3c30"
+      },
+      {
+        "index": 19,
+        "id": "7376c2f6",
+        "execution_count": 20,
+        "lines": 7,
+        "sha256": "33b337a91c7371283b30406002f9bf659b565b4ef92024233477256e2e05e56b"
+      },
+      {
+        "index": 20,
+        "id": "d48e402e",
+        "execution_count": 21,
+        "lines": 53,
+        "sha256": "ff0bfe29afd4f519db39df9ee21a87bcbdd75c99a549c01e530c596b773b0c32"
+      }
+    ],
+    "generated_module": {
+      "path": "D:\\kaggle\\public_7x_replication\\generated\\aevion_selector_physical_runtime.py",
+      "bytes": 10448,
+      "sha256": "88aadf94c53fc040e5bb678c5c4d7c099e349942d0492a6386b82e56048526b5"
+    },
+    "module_import_seconds": 4.070354899999074
+  },
+  "sample_submission": {
+    "path": "D:\\kaggle\\GOH II new\\raw_data\\sample_submission.csv",
+    "bytes": 254725,
+    "sha256": "7498f19ba1be281328c31a39044d4ba5f84e71c8f4115c613b5531f42aaff85a"
+  },
+  "branch_proof": {
+    "test_wells": 3,
+    "all_test_wells_have_same_id_train": true,
+    "all_rows_use_physical_branch": true,
+    "selector_stub_contract": true,
+    "selector_arrays_consumed_by_submission": false,
+    "cell17_vs_direct_physical": {
+      "rows": 14151,
+      "rmse": 0.0,
+      "mean_abs": 0.0,
+      "p95_abs": 0.0,
+      "max_abs": 0.0,
+      "changed_rows": 0
+    },
+    "selector_execution": {
+      "execution_seconds": 0.4862479000003077,
+      "pf_calls": [
+        {
+          "rows": 5278,
+          "n_particles": 500,
+          "n_seeds": 128
+        },
+        {
+          "rows": 7559,
+          "n_particles": 500,
+          "n_seeds": 128
+        },
+        {
+          "rows": 6384,
+          "n_particles": 500,
+          "n_seeds": 128
+        }
+      ],
+      "beam_calls": [
+        {
+          "rows": 5278
+        },
+        {
+          "rows": 7559
+        },
+        {
+          "rows": 6384
+        }
+      ],
+      "pf_beam_mode": "output-equivalent stubs",
+      "justification": "All test wells have successful same-ID physical predictions; notebook cell 17 selects tvt_phys for every submission row, so selector arrays are not read by sub_2."
+    }
+  },
+  "runs": {
+    "run1": {
+      "execution_seconds": 0.12499399999978777,
+      "projection_wells": 3,
+      "projection_move": {
+        "rmse": 1.178284876509628,
+        "mean_abs": 0.7135346227661823,
+        "p95_abs": 1.9957593748704312,
+        "max_abs": 8.182742180162677,
+        "changed_rows": 14151
+      },
+      "outputs": {
+        "blend": {
+          "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\sp45_chain\\run1\\blend_submission.csv",
+          "bytes": 478199,
+          "sha256": "f9568cdfb07017b50a6351f0e0b865e66402b89dc82abfc3e0f24e43b8cb0f28"
+        },
+        "projection": {
+          "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\sp45_chain\\run1\\sp45_projection_submission.csv",
+          "bytes": 478145,
+          "sha256": "d8ebc10de7619cdb0829478e7b18614cb426908b916afbea11fc40bcc6a9052e"
+        }
+      }
+    },
+    "repeat": {
+      "execution_seconds": 0.11934219999966444,
+      "projection_wells": 3,
+      "projection_move": {
+        "rmse": 1.166875395611518,
+        "mean_abs": 0.714592153337866,
+        "p95_abs": 2.1388919317578257,
+        "max_abs": 8.01619390346059,
+        "changed_rows": 14151
+      },
+      "outputs": {
+        "blend": {
+          "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\sp45_chain\\repeat\\blend_submission.csv",
+          "bytes": 478429,
+          "sha256": "9146315ef1ba5aa288dce21702c13976781dc4ffa7c4676c3485d1df91c7caf4"
+        },
+        "projection": {
+          "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\sp45_chain\\repeat\\sp45_projection_submission.csv",
+          "bytes": 478238,
+          "sha256": "7e49d3fda711eb4c5a020871c46ceb577cbe57da14759947a4334bc7f9c3c822"
+        }
+      }
+    }
+  },
+  "stability": [
+    {
+      "stage": "sub1_pp",
+      "rows": 14151,
+      "rmse": 2.7248376147982456,
+      "mean_abs": 1.6963586848127716,
+      "p95_abs": 6.3133928213328545,
+      "max_abs": 9.656081635896044,
+      "changed_rows": 14151,
+      "mean_abs_fraction_of_sub1": 1.0
+    },
+    {
+      "stage": "blend_0.3_0.7",
+      "rows": 14151,
+      "rmse": 0.81745128443947,
+      "mean_abs": 0.5089076054438443,
+      "p95_abs": 1.8940178463999473,
+      "max_abs": 2.8968244907682674,
+      "changed_rows": 14151,
+      "mean_abs_fraction_of_sub1": 0.30000000000000754
+    },
+    {
+      "stage": "sp45_projection",
+      "rows": 14151,
+      "rmse": 0.7576707838342053,
+      "mean_abs": 0.5174161145895679,
+      "p95_abs": 1.6982379466080602,
+      "max_abs": 2.647896292495716,
+      "changed_rows": 14151,
+      "mean_abs_fraction_of_sub1": 0.30501574886367594
+    }
+  ],
+  "golden_sp45_comparison": {
+    "run1": {
+      "rows": 14151,
+      "rmse": 0.4807609784031578,
+      "mean_abs": 0.3613080755189661,
+      "p95_abs": 0.8914109840143283,
+      "max_abs": 1.250066690337917,
+      "changed_rows": 14151
+    },
+    "repeat": {
+      "rows": 14151,
+      "rmse": 0.356478618808006,
+      "mean_abs": 0.23887696864694455,
+      "p95_abs": 0.8165597757897558,
+      "max_abs": 1.7066966190923267,
+      "changed_rows": 14151
+    }
+  },
+  "golden_physical_comparison": {
+    "golden_submission_public_self_verified": {
+      "rows": 14151,
+      "rmse": 9.138866405399016e-13,
+      "mean_abs": 4.591498939626739e-13,
+      "p95_abs": 1.8189894035458565e-12,
+      "max_abs": 1.8189894035458565e-12,
+      "changed_rows": 3572
+    },
+    "golden_submission_gold_prefix_conservative": {
+      "rows": 14151,
+      "rmse": 9.138866405399016e-13,
+      "mean_abs": 4.591498939626739e-13,
+      "p95_abs": 1.8189894035458565e-12,
+      "max_abs": 1.8189894035458565e-12,
+      "changed_rows": 3572
+    },
+    "golden_submission": {
+      "rows": 14151,
+      "rmse": 0.005251345382853745,
+      "mean_abs": 0.0041730529562504235,
+      "p95_abs": 0.011375521033187397,
+      "max_abs": 0.013934382855950389,
+      "changed_rows": 14151
+    }
+  },
+  "same_id_train_reference_note": "Diagnostic only: these labels come from local same-ID train wells and are not claimed to be the official hidden leaderboard labels.",
+  "same_id_train_metrics": [
+    {
+      "candidate": "golden_submission",
+      "rows": 14151,
+      "rmse": 0.0,
+      "mae": 0.0,
+      "bias": 0.0,
+      "p95_abs": 0.0,
+      "max_abs": 0.0
+    },
+    {
+      "candidate": "sub2_physical",
+      "rows": 14151,
+      "rmse": 0.005251345382853745,
+      "mae": 0.0041730529562504235,
+      "bias": -0.0011792695002456732,
+      "p95_abs": 0.011375521033187397,
+      "max_abs": 0.013934382855950389
+    },
+    {
+      "candidate": "golden_submission_public_self_verified",
+      "rows": 14151,
+      "rmse": 0.005251345382881741,
+      "mae": 0.004173052956327034,
+      "bias": -0.0011792695003703584,
+      "p95_abs": 0.011375521033187397,
+      "max_abs": 0.013934382857769378
+    },
+    {
+      "candidate": "golden_submission_gold_prefix_conservative",
+      "rows": 14151,
+      "rmse": 0.005251345382881741,
+      "mae": 0.004173052956327034,
+      "bias": -0.0011792695003703584,
+      "p95_abs": 0.011375521033187397,
+      "max_abs": 0.013934382857769378
+    },
+    {
+      "candidate": "blend_repeat",
+      "rows": 14151,
+      "rmse": 0.8974607883833332,
+      "mae": 0.6805496309374858,
+      "bias": 0.03720468998463509,
+      "p95_abs": 2.046634534889563,
+      "max_abs": 2.8232541974630294
+    },
+    {
+      "candidate": "blend_run1",
+      "rows": 14151,
+      "rmse": 1.3186559336339996,
+      "mae": 0.9429790669129284,
+      "bias": 0.11757906913740859,
+      "p95_abs": 3.223408456337893,
+      "max_abs": 4.143968958835103
+    },
+    {
+      "candidate": "sp45_projection_repeat",
+      "rows": 14151,
+      "rmse": 1.5061009309398499,
+      "mae": 1.1334386023565404,
+      "bias": 0.1677182569976915,
+      "p95_abs": 2.9453793897009746,
+      "max_abs": 8.010876104264753
+    },
+    {
+      "candidate": "golden_sp45_projection_submission",
+      "rows": 14151,
+      "rmse": 1.6225697054048507,
+      "mae": 1.2291842982675996,
+      "bias": 0.2961539039096351,
+      "p95_abs": 3.2276592164380418,
+      "max_abs": 7.655429471713433
+    },
+    {
+      "candidate": "sp45_projection_run1",
+      "rows": 14151,
+      "rmse": 1.8639438943757614,
+      "mae": 1.3902245087071743,
+      "bias": 0.24999644360446402,
+      "p95_abs": 3.750311708497975,
+      "max_abs": 8.17755191926517
+    },
+    {
+      "candidate": "golden_submission_sp45_fleongg_w0.55",
+      "rows": 14151,
+      "rmse": 2.350615265365267,
+      "mae": 1.7691643588676131,
+      "bias": 0.7147206076095614,
+      "p95_abs": 5.232410223721672,
+      "max_abs": 6.195364756735216
+    },
+    {
+      "candidate": "sub1_pp_repeat",
+      "rows": 14151,
+      "rmse": 2.9921538772611975,
+      "mae": 2.268986146098904,
+      "bias": 0.12676726211797434,
+      "p95_abs": 6.8319708568496935,
+      "max_abs": 9.420027551535895
+    },
+    {
+      "candidate": "golden_fleongg_pretrained_submission",
+      "rows": 14151,
+      "rmse": 3.7709733807174177,
+      "mae": 2.776331123539138,
+      "bias": 1.2263021343539002,
+      "p95_abs": 8.689564678404167,
+      "max_abs": 10.128148325722577
+    },
+    {
+      "candidate": "sub1_pp_run1",
+      "rows": 14151,
+      "rmse": 4.395993361961847,
+      "mae": 3.143131402706584,
+      "bias": 0.3946818592938363,
+      "p95_abs": 10.745400810273168,
+      "max_abs": 13.822410089440382
+    }
+  ],
+  "golden_inputs": {
+    "sp45_projection_submission.csv": {
+      "path": "D:\\kaggle\\public_7x_replication\\golden\\aevion_kernel_output\\sp45_projection_submission.csv",
+      "bytes": 463133,
+      "sha256": "6877da3407e5390a7cc5555417da1cea0228f61a2b75ec91999208f1ad66335c"
+    },
+    "fleongg_pretrained_submission.csv": {
+      "path": "D:\\kaggle\\public_7x_replication\\golden\\aevion_kernel_output\\fleongg_pretrained_submission.csv",
+      "bytes": 463143,
+      "sha256": "dda4923a3cfaf579549a220ebe6703b119a5cccf15dfbbe5b67d596f724daceb"
+    },
+    "submission_sp45_fleongg_w0.55.csv": {
+      "path": "D:\\kaggle\\public_7x_replication\\golden\\aevion_kernel_output\\submission_sp45_fleongg_w0.55.csv",
+      "bytes": 464136,
+      "sha256": "c81c5194e2427b063d5d67ec2d4b6fabb69f6ebb069d9176aa250a0e7a39d399"
+    },
+    "submission_public_self_verified.csv": {
+      "path": "D:\\kaggle\\public_7x_replication\\golden\\aevion_kernel_output\\submission_public_self_verified.csv",
+      "bytes": 464612,
+      "sha256": "fdf4a8175b6ec6a70c9b78fd6916ac3c317e43f7e9c08bbca87cd02314801ca9"
+    },
+    "submission_gold_prefix_conservative.csv": {
+      "path": "D:\\kaggle\\public_7x_replication\\golden\\aevion_kernel_output\\submission_gold_prefix_conservative.csv",
+      "bytes": 464612,
+      "sha256": "2b86386f19279e79e7184096f353ccf2b97785de67b268caa56aa5f85405a815"
+    },
+    "submission.csv": {
+      "path": "D:\\kaggle\\public_7x_replication\\golden\\aevion_kernel_output\\submission.csv",
+      "bytes": 334775,
+      "sha256": "2ebc68819f77feb407e5bb854906cf10b90886f7c47026e5420b02588e715fec"
+    }
+  },
+  "outputs": {
+    "sub2_physical": {
+      "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\sp45_chain\\sub2_physical.csv",
+      "bytes": 478764,
+      "sha256": "b7d8431695d0c5c9a36b0c04fde0a0f98690f8be83b8d3b6f956bef33e497ae8"
+    },
+    "same_id_train_reference": {
+      "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\sp45_chain\\same_id_train_reference.parquet",
+      "bytes": 145632,
+      "sha256": "f65eb878f33538fe4fb9c9b333a53c4523e85da3a6ed45a8b02cdb27bba42846"
+    },
+    "selector_physical_audit": {
+      "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\sp45_chain\\selector_physical_audit.csv",
+      "bytes": 1520,
+      "sha256": "1ccd203835a2f394451a1c7171c65cf97ececbfd371872454bc9a706c6e78a21"
+    },
+    "stability_by_stage": {
+      "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\sp45_chain\\stability_by_stage.csv",
+      "bytes": 426,
+      "sha256": "d186d72c4cd9a9dbd81f9e1848d99d06ba7b6121e3b5c1a8aab6d7391de13564"
+    },
+    "candidate_metrics": {
+      "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\sp45_chain\\candidate_same_id_train_metrics.csv",
+      "bytes": 1639,
+      "sha256": "15492dd280aad23d88853b011ff3c4b1df33aa2fbe6d94a5bdd3007522b97e6c"
+    },
+    "candidate_metrics_by_well": {
+      "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage4\\sp45_chain\\candidate_same_id_train_metrics_by_well.csv",
+      "bytes": 5125,
+      "sha256": "7da5aaa289dac586f0e1491a62c8c20d335dc467f788461472d6845495b19bcd"
+    }
+  }
+}

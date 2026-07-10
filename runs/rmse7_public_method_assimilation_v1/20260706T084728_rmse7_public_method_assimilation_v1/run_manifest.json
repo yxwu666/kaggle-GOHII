@@ -1,0 +1,30 @@
+{
+  "run_dir": "D:\\kaggle\\kaggle-GOHII\\runs\\rmse7_public_method_assimilation_v1\\20260706T084728_rmse7_public_method_assimilation_v1",
+  "directions": [
+    {
+      "direction": "target_free_geosteering_alignment",
+      "best_overall_rmse": 13.555385217482062,
+      "best_blend_improvement_vs_reference_proxy": -0.039598105775784376,
+      "diagnostic_oracle_rmse": 12.077392421257755,
+      "residual_corr_with_reference_proxy": 0.31983160555184476,
+      "classification": "stop"
+    },
+    {
+      "direction": "wavelet_dtw_alignment",
+      "best_overall_rmse": 13.51865071876911,
+      "best_blend_improvement_vs_reference_proxy": -0.002863607062831619,
+      "diagnostic_oracle_rmse": 11.847939694032723,
+      "residual_corr_with_reference_proxy": 0.8508339481695171,
+      "classification": "stop"
+    },
+    {
+      "direction": "domain_aware_geosteering_gbdt",
+      "best_overall_rmse": 13.507583780842197,
+      "best_blend_improvement_vs_reference_proxy": 0.008203330864080982,
+      "diagnostic_oracle_rmse": 11.448962468454305,
+      "residual_corr_with_reference_proxy": 0.5389290976259141,
+      "classification": "medium_potential_needs_more_signal"
+    }
+  ],
+  "conclusion": "No direction meets the high-potential criteria. The current local feature/model framework still lacks a credible RMSE7 path; partner should prioritize public 7.x pipeline replication rather than scaling the existing 13.50 ensemble."
+}

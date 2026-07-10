@@ -1,0 +1,931 @@
+{
+  "status": "pass",
+  "created_utc": "2026-07-10T07:36:25.146166+00:00",
+  "elapsed_seconds": 62.13797599999998,
+  "contract": {
+    "reference_model": "D:\\kaggle\\input\\datasets\\ravaghi\\wellbore-geology-prediction-artifacts\\models\\lightgbm-1\\lgbmregressor_trainer_20260526182612.pkl",
+    "reference_model_sha256": "5b8c34db51508138826c682d9dc0787557f6bccdb9fbb858d3fad27dc0a84a39",
+    "feature_names": [
+      "last_known_tvt",
+      "pf_ancc",
+      "pf_ancc_std",
+      "pf_ancc_delta",
+      "pf_z",
+      "pf_z_delta",
+      "pf_vs_z",
+      "beam_cons_d",
+      "beam_loose_d",
+      "beam_vcons_d",
+      "beam_sm5_d",
+      "beam_vloose_d",
+      "beam_mid_d",
+      "beam_stiff_d",
+      "beam_mean_d",
+      "beam_std_d",
+      "beam_med_d",
+      "sc8_d",
+      "sc8_sc",
+      "sc15_d",
+      "sc15_sc",
+      "sc25_d",
+      "sc25_sc",
+      "sc_cons_d",
+      "sc_ens_d",
+      "sc_trust",
+      "hyb_d",
+      "sig_std",
+      "sig_mean_d",
+      "tvtF_ANCC",
+      "tvtFw_ANCC",
+      "tvtF50_ANCC",
+      "bw_ANCC",
+      "bww_ANCC",
+      "bw50_ANCC",
+      "bw_early_ANCC",
+      "bw_mid_ANCC",
+      "tvtF_ASTNU",
+      "tvtFw_ASTNU",
+      "tvtF50_ASTNU",
+      "bw_ASTNU",
+      "bww_ASTNU",
+      "bw50_ASTNU",
+      "bw_early_ASTNU",
+      "bw_mid_ASTNU",
+      "tvtF_ASTNL",
+      "tvtFw_ASTNL",
+      "tvtF50_ASTNL",
+      "bw_ASTNL",
+      "bww_ASTNL",
+      "bw50_ASTNL",
+      "bw_early_ASTNL",
+      "bw_mid_ASTNL",
+      "tvtF_EGFDU",
+      "tvtFw_EGFDU",
+      "tvtF50_EGFDU",
+      "bw_EGFDU",
+      "bww_EGFDU",
+      "bw50_EGFDU",
+      "bw_early_EGFDU",
+      "bw_mid_EGFDU",
+      "tvtF_EGFDL",
+      "tvtFw_EGFDL",
+      "tvtF50_EGFDL",
+      "bw_EGFDL",
+      "bww_EGFDL",
+      "bw50_EGFDL",
+      "bw_early_EGFDL",
+      "bw_mid_EGFDL",
+      "tvtF_BUDA",
+      "tvtFw_BUDA",
+      "tvtF50_BUDA",
+      "bw_BUDA",
+      "bww_BUDA",
+      "bw50_BUDA",
+      "bw_early_BUDA",
+      "bw_mid_BUDA",
+      "frm_rmse_ANCC",
+      "frm_rmse_ASTNU",
+      "frm_rmse_ASTNL",
+      "frm_rmse_EGFDU",
+      "frm_rmse_EGFDL",
+      "frm_rmse_BUDA",
+      "form_mean_d",
+      "form_std_d",
+      "form_rng_d",
+      "spatial_ancc_d",
+      "spatial_knn_dist",
+      "dense_ancc",
+      "dense_std",
+      "dense_dist",
+      "tvt_dense_d",
+      "tvt_densew_d",
+      "tvt_dense50_d",
+      "dense_rmse",
+      "dense_bias",
+      "dense_nb_std",
+      "pf_vs_spatial",
+      "pf_vs_dense",
+      "spatial_vs_dense",
+      "beam_vs_spatial",
+      "sc_vs_beam",
+      "cal_a",
+      "cal_b",
+      "pfx_rmse",
+      "known_len",
+      "eval_len",
+      "slp_all",
+      "slp_50",
+      "slp_z",
+      "slp_b_d_all",
+      "slp_b_d_50",
+      "ktvt_range",
+      "ktvt_std",
+      "md_since",
+      "frac",
+      "frac2",
+      "sqrt_frac",
+      "z",
+      "dx",
+      "dy",
+      "dz",
+      "dxy",
+      "dzdmd",
+      "dxdmd",
+      "dydmd",
+      "gr",
+      "gr_d1",
+      "gr_d2",
+      "gr_env",
+      "gr_nrg",
+      "gr_vs_tw_anc",
+      "gr_vs_slp_all",
+      "tda-80",
+      "tda-40",
+      "tda-20",
+      "tda-10",
+      "tda-5",
+      "tda0",
+      "tda5",
+      "tda10",
+      "tda20",
+      "tda40",
+      "tda80",
+      "tdbc-40",
+      "tdbc-20",
+      "tdbc-10",
+      "tdbc-5",
+      "tdbc-3",
+      "tdbc0",
+      "tdbc3",
+      "tdbc5",
+      "tdbc10",
+      "tdbc20",
+      "tdbc40",
+      "tdsc-30",
+      "tdsc-15",
+      "tdsc-8",
+      "tdsc-4",
+      "tdsc-2",
+      "tdsc0",
+      "tdsc2",
+      "tdsc4",
+      "tdsc8",
+      "tdsc15",
+      "tdsc30",
+      "tdpf-30",
+      "tdpf-15",
+      "tdpf-8",
+      "tdpf-4",
+      "tdpf-2",
+      "tdpf0",
+      "tdpf2",
+      "tdpf4",
+      "tdpf8",
+      "tdpf15",
+      "tdpf30",
+      "tw_range",
+      "tw_gr_mean",
+      "grm5",
+      "grs5",
+      "grm21",
+      "grs21",
+      "grm51",
+      "grs51",
+      "grm101",
+      "grs101",
+      "glag1",
+      "glead1",
+      "glag5",
+      "glead5",
+      "glag15",
+      "glead15",
+      "glag30",
+      "glead30"
+    ],
+    "feature_count": 195,
+    "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+    "oof_rows": 3783989
+  },
+  "test_regeneration": {
+    "run_1": {
+      "runtime": {
+        "notebook_path": "D:\\kaggle\\public_7x_replication\\sources\\aevionlabs_public-score-rogii-lb-7-159.json",
+        "notebook_sha256": "b87db31d97db284d0926f049808856ea308d612c179d680c54b9220a5a09b719",
+        "cells": [
+          {
+            "index": 2,
+            "id": "d6d5342e",
+            "execution_count": 3,
+            "lines": 23,
+            "sha256": "6861386c8b970b5b0fc99094999e65ee30178a762a385676fe8762e012a6fe0e"
+          },
+          {
+            "index": 3,
+            "id": "55e2e4e7",
+            "execution_count": 4,
+            "lines": 9,
+            "sha256": "6e753f3b16520c541e4fa63e007d2ca1b76dd258df0e94bd2bfb4fcd4a14e94b"
+          },
+          {
+            "index": 5,
+            "id": "fb34f7c1",
+            "execution_count": 6,
+            "lines": 572,
+            "sha256": "56f8570ef85ee77008fa5d8fc81307fb23d01856b4328701da8aec7e0e521e6a"
+          }
+        ],
+        "generated_module_path": "D:\\kaggle\\public_7x_replication\\generated\\aevion_preprocessing_runtime.py",
+        "generated_module_sha256": "b120a7f7f93850f3f5b2f669f0ca65f2d497d08619c72a6a50c36bef9f9beabb",
+        "module_import_seconds": 9.09963080000125,
+        "public_ncpu": 4
+      },
+      "build_elapsed_seconds": 3.383641299998999,
+      "total_elapsed_seconds": 12.628226599999834,
+      "audit": {
+        "rows": 14151,
+        "columns": 197,
+        "wells": 3,
+        "unique_ids": 14151,
+        "feature_count": 195,
+        "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+        "feature_contract_match": true,
+        "first_feature_mismatch": null,
+        "nan_count": 0,
+        "inf_count": 0,
+        "dtype_counts": {
+          "float32": 195,
+          "object": 2
+        },
+        "errors": []
+      },
+      "id_audit": {
+        "sample_rows": 14151,
+        "frame_rows": 14151,
+        "sample_unique_ids": 14151,
+        "frame_unique_ids": 14151,
+        "missing_ids": 0,
+        "extra_ids": 0,
+        "same_set": true,
+        "same_order": true
+      }
+    },
+    "run_2": {
+      "runtime": {
+        "notebook_path": "D:\\kaggle\\public_7x_replication\\sources\\aevionlabs_public-score-rogii-lb-7-159.json",
+        "notebook_sha256": "b87db31d97db284d0926f049808856ea308d612c179d680c54b9220a5a09b719",
+        "cells": [
+          {
+            "index": 2,
+            "id": "d6d5342e",
+            "execution_count": 3,
+            "lines": 23,
+            "sha256": "6861386c8b970b5b0fc99094999e65ee30178a762a385676fe8762e012a6fe0e"
+          },
+          {
+            "index": 3,
+            "id": "55e2e4e7",
+            "execution_count": 4,
+            "lines": 9,
+            "sha256": "6e753f3b16520c541e4fa63e007d2ca1b76dd258df0e94bd2bfb4fcd4a14e94b"
+          },
+          {
+            "index": 5,
+            "id": "fb34f7c1",
+            "execution_count": 6,
+            "lines": 572,
+            "sha256": "56f8570ef85ee77008fa5d8fc81307fb23d01856b4328701da8aec7e0e521e6a"
+          }
+        ],
+        "generated_module_path": "D:\\kaggle\\public_7x_replication\\generated\\aevion_preprocessing_runtime.py",
+        "generated_module_sha256": "b120a7f7f93850f3f5b2f669f0ca65f2d497d08619c72a6a50c36bef9f9beabb",
+        "module_import_seconds": 7.281909100000121,
+        "public_ncpu": 4
+      },
+      "build_elapsed_seconds": 3.1795414999996865,
+      "total_elapsed_seconds": 10.5993397000002,
+      "audit": {
+        "rows": 14151,
+        "columns": 197,
+        "wells": 3,
+        "unique_ids": 14151,
+        "feature_count": 195,
+        "feature_names_sha256": "4a32047aab2944356c710735e235a0c1fb1e89eb81dcaa17169731a676187e0f",
+        "feature_contract_match": true,
+        "first_feature_mismatch": null,
+        "nan_count": 0,
+        "inf_count": 0,
+        "dtype_counts": {
+          "float32": 195,
+          "object": 2
+        },
+        "errors": []
+      },
+      "id_audit": {
+        "sample_rows": 14151,
+        "frame_rows": 14151,
+        "sample_unique_ids": 14151,
+        "frame_unique_ids": 14151,
+        "missing_ids": 0,
+        "extra_ids": 0,
+        "same_set": true,
+        "same_order": true
+      }
+    },
+    "comparison": {
+      "same_ids": true,
+      "bitwise_equal_features": false,
+      "changed_values": 293292,
+      "changed_columns": 21,
+      "max_abs_difference": 69.76448822021484,
+      "mean_abs_difference": 0.5082979211999791,
+      "top_changed_features": [
+        {
+          "feature": "tdpf15",
+          "max_abs_difference": 69.76448822021484
+        },
+        {
+          "feature": "tdpf-4",
+          "max_abs_difference": 69.15281295776367
+        },
+        {
+          "feature": "tdpf-8",
+          "max_abs_difference": 65.34324645996094
+        },
+        {
+          "feature": "tdpf8",
+          "max_abs_difference": 64.41199111938477
+        },
+        {
+          "feature": "tdpf-2",
+          "max_abs_difference": 64.30972290039062
+        },
+        {
+          "feature": "tdpf4",
+          "max_abs_difference": 64.19780731201172
+        },
+        {
+          "feature": "tdpf-15",
+          "max_abs_difference": 62.2243766784668
+        },
+        {
+          "feature": "tdpf0",
+          "max_abs_difference": 60.33319854736328
+        },
+        {
+          "feature": "tdpf2",
+          "max_abs_difference": 57.838050842285156
+        },
+        {
+          "feature": "tdpf-30",
+          "max_abs_difference": 55.808414459228516
+        }
+      ]
+    },
+    "run_1_output": {
+      "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\test_features_public_order.parquet",
+      "bytes": 7919552,
+      "sha256": "91790c9306fc85ce9075bb89088f761401011fb63a602c10ad14ad0f22985421"
+    },
+    "run_2_output": {
+      "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\test_features_public_order_repeat.parquet",
+      "bytes": 7926481,
+      "sha256": "b547535d3c7139d3e26301b5135b451cebb369b5ea57065bbcb22a53a89b49c0"
+    }
+  },
+  "alignment": {
+    "rows": 3783989,
+    "parts": 38,
+    "part_rows": [
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      100000,
+      83989
+    ],
+    "group_mismatches": 0,
+    "target_finite": true
+  },
+  "base_models": [
+    {
+      "name": "lightgbm-1",
+      "path": "D:\\kaggle\\input\\datasets\\ravaghi\\wellbore-geology-prediction-artifacts\\models\\lightgbm-1\\lgbmregressor_trainer_20260526182612.pkl",
+      "sha256": "5b8c34db51508138826c682d9dc0787557f6bccdb9fbb858d3fad27dc0a84a39",
+      "estimators": 5,
+      "group_mismatches": 0,
+      "stored_overall_rmse": 10.766785799946081,
+      "recomputed_overall_rmse": 10.766785799946081,
+      "overall_rmse_delta": 0.0,
+      "stored_fold_rmse": [
+        9.639739449993666,
+        11.204347916634662,
+        9.845405916451504,
+        11.674014896420868,
+        11.31190591963693
+      ],
+      "recomputed_fold_rmse": [
+        9.671873872471005,
+        11.152745025543783,
+        9.791269127999012,
+        11.742267201491304,
+        11.311710200042777
+      ],
+      "fold_rmse_max_delta": 0.06825230507043578,
+      "oof_min": -56.63668127087699,
+      "oof_max": 66.38750681314285,
+      "test_min": -24.063132919202925,
+      "test_max": 14.498366357062086,
+      "test_mean": -1.8817876145981056,
+      "test_repeat_max_abs_difference": 9.682847445926996,
+      "test_repeat_mean_abs_difference": 1.637315059450574,
+      "elapsed_seconds": 2.841919600001347
+    },
+    {
+      "name": "lightgbm-2",
+      "path": "D:\\kaggle\\input\\datasets\\ravaghi\\wellbore-geology-prediction-artifacts\\models\\lightgbm-2\\lgbmregressor_trainer_20260526190415.pkl",
+      "sha256": "4384298a78736530f7b9b00a2908f9c8be478e5856b64cbc8f1f34a3d5889944",
+      "estimators": 5,
+      "group_mismatches": 0,
+      "stored_overall_rmse": 10.485238926940431,
+      "recomputed_overall_rmse": 10.485238926940431,
+      "overall_rmse_delta": 0.0,
+      "stored_fold_rmse": [
+        9.46658313053839,
+        10.830967877928279,
+        9.541640850767845,
+        11.525874028041137,
+        10.903987053587308
+      ],
+      "recomputed_fold_rmse": [
+        9.471439496449937,
+        10.716749794420624,
+        9.542546102231347,
+        11.571865402477693,
+        10.96295871388442
+      ],
+      "fold_rmse_max_delta": 0.11421808350765517,
+      "oof_min": -43.23297041639779,
+      "oof_max": 55.143972108605205,
+      "test_min": -23.275256055494133,
+      "test_max": 14.499006398795242,
+      "test_mean": -2.0027337706052672,
+      "test_repeat_max_abs_difference": 6.740396395293939,
+      "test_repeat_mean_abs_difference": 1.377076702329579,
+      "elapsed_seconds": 8.05363430000034
+    },
+    {
+      "name": "lightgbm-3",
+      "path": "D:\\kaggle\\input\\datasets\\ravaghi\\wellbore-geology-prediction-artifacts\\models\\lightgbm-3\\lgbmregressor_trainer_20260526192806.pkl",
+      "sha256": "053d458f382aa1bdc2f22525e13d7ecb3c6b20a7637144eb8b708ef005cef5be",
+      "estimators": 5,
+      "group_mismatches": 0,
+      "stored_overall_rmse": 10.47332790043362,
+      "recomputed_overall_rmse": 10.473327900433617,
+      "overall_rmse_delta": 3.552713678800501e-15,
+      "stored_fold_rmse": [
+        9.440967372355802,
+        10.76979974969844,
+        9.539696510535858,
+        11.455079065826874,
+        11.005497850272551
+      ],
+      "recomputed_fold_rmse": [
+        9.44611438706925,
+        10.680567301024215,
+        9.543676018615065,
+        11.509542056003188,
+        11.027719242347395
+      ],
+      "fold_rmse_max_delta": 0.08923244867422397,
+      "oof_min": -43.7284383318517,
+      "oof_max": 54.658248123199066,
+      "test_min": -22.786902084883877,
+      "test_max": 14.26855612380344,
+      "test_mean": -1.957582144540385,
+      "test_repeat_max_abs_difference": 7.421280351992005,
+      "test_repeat_mean_abs_difference": 1.3872256783309886,
+      "elapsed_seconds": 4.658351300000504
+    },
+    {
+      "name": "catboost-1",
+      "path": "D:\\kaggle\\input\\datasets\\ravaghi\\wellbore-geology-prediction-artifacts\\models\\catboost-1\\catboostregressor_trainer_20260526193740.pkl",
+      "sha256": "5ea8b0705fae314bbd4194ee92c3eb5d2292ba761bd177b91ed898ac72ddf867",
+      "estimators": 5,
+      "group_mismatches": 0,
+      "stored_overall_rmse": 10.575040956891591,
+      "recomputed_overall_rmse": 10.575040956891586,
+      "overall_rmse_delta": 5.329070518200751e-15,
+      "stored_fold_rmse": [
+        9.753873437023763,
+        10.80825460121818,
+        9.548317660363415,
+        11.543571870223156,
+        11.080745949815642
+      ],
+      "recomputed_fold_rmse": [
+        9.796602828636495,
+        10.666058975739624,
+        9.555893291431815,
+        11.547541431604682,
+        11.169807368906469
+      ],
+      "fold_rmse_max_delta": 0.14219562547855702,
+      "oof_min": -43.878804495030636,
+      "oof_max": 66.50132531721431,
+      "test_min": -22.156707689797962,
+      "test_max": 14.896458805933525,
+      "test_mean": -2.24062181558756,
+      "test_repeat_max_abs_difference": 9.255548286038197,
+      "test_repeat_mean_abs_difference": 1.5887482745763908,
+      "elapsed_seconds": 3.111274400000184
+    },
+    {
+      "name": "catboost-2",
+      "path": "D:\\kaggle\\input\\datasets\\ravaghi\\wellbore-geology-prediction-artifacts\\models\\catboost-2\\catboostregressor_trainer_20260526194838.pkl",
+      "sha256": "3abcc44faebd1f374320e5939b19f6a5e911f9b2ac75f55054dd860e37aca4f4",
+      "estimators": 5,
+      "group_mismatches": 0,
+      "stored_overall_rmse": 10.555027391459404,
+      "recomputed_overall_rmse": 10.555027391459403,
+      "overall_rmse_delta": 1.7763568394002505e-15,
+      "stored_fold_rmse": [
+        9.814318421591885,
+        10.772469416724975,
+        9.508063916486375,
+        11.449819616894976,
+        11.09863585812093
+      ],
+      "recomputed_fold_rmse": [
+        9.873621670011005,
+        10.639204985917699,
+        9.53944940763771,
+        11.500185360158985,
+        11.095484257700795
+      ],
+      "fold_rmse_max_delta": 0.13326443080727657,
+      "oof_min": -48.220750324648634,
+      "oof_max": 62.89872306668258,
+      "test_min": -23.090454027862148,
+      "test_max": 14.065193879165127,
+      "test_mean": -1.9458477053398306,
+      "test_repeat_max_abs_difference": 9.759686029188002,
+      "test_repeat_mean_abs_difference": 1.6208357696657165,
+      "elapsed_seconds": 3.1090939000005164
+    }
+  ],
+  "ridge": {
+    "params": {
+      "random_state": 42,
+      "alpha": 1.6602834637650032,
+      "tol": 0.0005030247295617308,
+      "positive": true,
+      "fit_intercept": true
+    },
+    "overall_rmse": 10.412896849921259,
+    "fold_rmse": [
+      9.502547983227984,
+      10.698435343588589,
+      9.40917795456028,
+      11.410197838153533,
+      10.893581369540632
+    ],
+    "coefficients": [
+      [
+        0.0,
+        0.29115683406422915,
+        0.3837819119050206,
+        0.08868263938675452,
+        0.32586935210151813
+      ],
+      [
+        0.05366182772386947,
+        0.39128862532357817,
+        0.5169800773152716,
+        0.0,
+        0.15848522367994833
+      ],
+      [
+        0.0,
+        0.3134388853793032,
+        0.48635943468025916,
+        0.055014357734649966,
+        0.22994306129517325
+      ],
+      [
+        0.0,
+        0.3842366659373869,
+        0.4445038580548145,
+        0.07253404492700895,
+        0.18571855226194564
+      ],
+      [
+        0.0,
+        0.237983564836842,
+        0.505719384845536,
+        0.12051042697471963,
+        0.21425989020361894
+      ]
+    ],
+    "intercepts": [
+      -0.1831803502634206,
+      -0.19100211658859556,
+      -0.22425531262696619,
+      -0.1912105633038914,
+      -0.14550173564794644
+    ],
+    "test_min": -25.13222941050946,
+    "test_max": 15.372603209428593,
+    "test_mean": -2.355005787718095,
+    "elapsed_seconds": 4.0176119999996445,
+    "test_repeat_max_abs_difference": 8.482447121198172,
+    "test_repeat_mean_abs_difference": 1.5423088982219892
+  },
+  "outputs": {
+    "oof_parts": [
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0000.parquet",
+        "bytes": 6195391,
+        "sha256": "7c931b8a9404672454e122b1fab1a1fe61a069f6f843894f0ed52cc25ffe46c7",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0001.parquet",
+        "bytes": 6249223,
+        "sha256": "ca2693df52725654da91d8ef3e5ee524ae196f1bfc920301448c6f46b2015f03",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0002.parquet",
+        "bytes": 6160537,
+        "sha256": "8180d3e238a9a344b998e63ea828f8df9a16fb7dce8a3a0d6c94978e1f07fb06",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0003.parquet",
+        "bytes": 5993723,
+        "sha256": "de299cd3fe8a4ab98b9e9afa0d6ed851b124cd311dce934b23a1ce3cc88f5992",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0004.parquet",
+        "bytes": 6250362,
+        "sha256": "2f3758c319eb15d9ad7ff447d2fe6707bb6bbd9c901883079696e591a6702e6d",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0005.parquet",
+        "bytes": 6001497,
+        "sha256": "44c17786e3a5c8f3cb71849f12f1d073fa800f2d8a15f1923213d6f007a22ffd",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0006.parquet",
+        "bytes": 6444810,
+        "sha256": "466ea242a17b9cb83fa6a14cf2fd0eb7d831a8874608c7cf7ce6e3aec3da65cd",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0007.parquet",
+        "bytes": 6283327,
+        "sha256": "1fbd494fd1cbbbb32de4de459bb04a7c27e69172f89b314b231c80555fb7f406",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0008.parquet",
+        "bytes": 6053751,
+        "sha256": "dbe84300579377ebbaccd019f62da24a5096056bc08ecfe2f2c79ac9cffa5fc3",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0009.parquet",
+        "bytes": 6313596,
+        "sha256": "67d5b0e102ce1f8b3a802a456f578ad3b0620b7a21d1e7229f81516746aff16b",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0010.parquet",
+        "bytes": 6144582,
+        "sha256": "db5f8851f08064ed83e92ad78325dba90bc717dbf1e642cfe8d1359bf8ae2c9d",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0011.parquet",
+        "bytes": 6437989,
+        "sha256": "03b89505e57183031d3a1ae5013a7872105d9c83d6af4e2cdb5872d9d82303ee",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0012.parquet",
+        "bytes": 6292308,
+        "sha256": "5b430a38371507c6a3f849d91cfe64e293c31254d723ad6a8424e993583a5c2c",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0013.parquet",
+        "bytes": 6404639,
+        "sha256": "1bd41f3e5a98b61f7b89b9db7ff78e6b3158cd1d23d5a49ceaf858b15f15c357",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0014.parquet",
+        "bytes": 6267336,
+        "sha256": "2b699b1db40a995564d7d59eff33cd6b28cb3b4c3b66aad76fb035be0ed8f878",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0015.parquet",
+        "bytes": 6261525,
+        "sha256": "71476a876bf8a5a8a23bc4aa335a9ac55d51ea343705a65bfa92969e98f385ca",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0016.parquet",
+        "bytes": 6002949,
+        "sha256": "a35fc9c677c917a2c2bf868c91bdb38007fcc9ac6bd739a05f286e8c7a25a8ed",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0017.parquet",
+        "bytes": 6182467,
+        "sha256": "69d3535e8a211b068870402f43d322fb2ccaf3d9ec6fa12f8195b19ccc07bace",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0018.parquet",
+        "bytes": 6297326,
+        "sha256": "6b83994c00f50f80db7dce2e8b23454c385d92fc3c13c943ec48405b61b3b3b5",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0019.parquet",
+        "bytes": 6134596,
+        "sha256": "4f112a088ab73c0239988d70dab73898e1353c096b26909e973a8a9cb627dfbf",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0020.parquet",
+        "bytes": 6163568,
+        "sha256": "1c0c089405ddf54650004e85ca467e0227d29c9220b6d728d998edcda679bf88",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0021.parquet",
+        "bytes": 6171316,
+        "sha256": "b9e6e68d965b9fcae9af1e22b40b498a33b92cac5e902d86b5c96c1c5f4b64b0",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0022.parquet",
+        "bytes": 6312677,
+        "sha256": "d5dbd84f4d40729672aa774c76b2790d37d1b862634887f6d871ed0bb02ab5a2",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0023.parquet",
+        "bytes": 6142685,
+        "sha256": "dfd4f8d907ede1c3e0e133baec7f77ef10b764ff9f2bd24faf4c10396b572a31",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0024.parquet",
+        "bytes": 6074745,
+        "sha256": "b959deaf66555b4a9d8ddd0b7735f77879a174b3e5b0e4eed1389ba4962be75c",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0025.parquet",
+        "bytes": 6166937,
+        "sha256": "ce245dd69d41d4cfbd9f5215580c5d8a5090fdbc8ca0b3439214e3531bbcc6b2",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0026.parquet",
+        "bytes": 6113914,
+        "sha256": "5a9abc4539d62f193a86a9416836b91851b992f5ecfd1216436e95d6b231f1a6",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0027.parquet",
+        "bytes": 6237935,
+        "sha256": "148e651a729ec2e388abf48a34dc3b298f378d9558237e2212f36cbbbe15793f",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0028.parquet",
+        "bytes": 6000596,
+        "sha256": "fa208067ac42e95b850003a90e32db3b75915ed308de75945c584af8f6deb49a",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0029.parquet",
+        "bytes": 6123471,
+        "sha256": "61cbd361b1147c6882aa7115a3456516eff97ce2f48930a6c0cafffb5c640195",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0030.parquet",
+        "bytes": 6380591,
+        "sha256": "26d8b504d6926dec86ed518d6e6431f6917382c41407a49eac9b8f01e93b3a45",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0031.parquet",
+        "bytes": 6195612,
+        "sha256": "24b4e9f8fa1d71ae5ac538c73d16d00d54b941ac3726e66577827e1f1b9802fd",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0032.parquet",
+        "bytes": 6222455,
+        "sha256": "f463329047ddd6bb7d7ffe42392b88612f430e849e2322c15cde5dce627106d8",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0033.parquet",
+        "bytes": 6182584,
+        "sha256": "7f28c69fe61e7e6258d93d96c2f6fa3f9cafe1ec9553d8b26de8d9cc18101686",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0034.parquet",
+        "bytes": 6026253,
+        "sha256": "fe8bb404b884590272306d8acc2ffe3bb460bd931a98cc40b8ad279385b9d2fc",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0035.parquet",
+        "bytes": 6332640,
+        "sha256": "cc500e155989b9e36f682ba35542342c5af75495359f49d8bdf513e6484f6a8b",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0036.parquet",
+        "bytes": 6498058,
+        "sha256": "7d70ec0146c0ca39e33b80473d06681310d9d9c83d4e1d9010abe69356333707",
+        "rows": 100000
+      },
+      {
+        "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\oof_parts\\part-0037.parquet",
+        "bytes": 5271796,
+        "sha256": "7d92d8155fd0c937ef3af9e355050752ba2a1b0817a99d383afd183a147feba2",
+        "rows": 83989
+      }
+    ],
+    "test_predictions": {
+      "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\test_predictions.parquet",
+      "bytes": 929221,
+      "sha256": "a61b3de4c5d6ae1f7e920945cc1c2c56da762924f91e665dafdf7a88d876a2c7"
+    },
+    "test_predictions_repeat": {
+      "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\test_predictions_repeat.parquet",
+      "bytes": 932407,
+      "sha256": "b61cab182bb5e45c6dbeffc8c7aad0b9d79ac6c30ca2f9df06eac36937622379"
+    },
+    "ridge_stack": {
+      "path": "D:\\kaggle\\public_7x_replication\\artifacts\\aevion_stage3\\ridge_stack.joblib",
+      "bytes": 2926,
+      "sha256": "0b7572aa2075337e72fec0192ca51f64350ad4b7bf55d42a069ec194453607a2"
+    }
+  },
+  "warnings": [
+    "Public PF preprocessing is stochastic across fresh runtimes; run 1 is used for model replay and the measured variation is recorded.",
+    "lightgbm-1 stored fold RMSE cannot be reproduced by the current GroupKFold implementation; overall OOF RMSE and row groups match exactly.",
+    "lightgbm-2 stored fold RMSE cannot be reproduced by the current GroupKFold implementation; overall OOF RMSE and row groups match exactly.",
+    "lightgbm-3 stored fold RMSE cannot be reproduced by the current GroupKFold implementation; overall OOF RMSE and row groups match exactly.",
+    "catboost-1 stored fold RMSE cannot be reproduced by the current GroupKFold implementation; overall OOF RMSE and row groups match exactly.",
+    "catboost-2 stored fold RMSE cannot be reproduced by the current GroupKFold implementation; overall OOF RMSE and row groups match exactly."
+  ],
+  "errors": []
+}
